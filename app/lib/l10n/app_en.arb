@@ -1,0 +1,2942 @@
+{
+  "@@locale": "en",
+  "appName": "Tillpost Retail POS",
+  "appSubtitle": "RETAIL POINT OF SALE & INVENTORY",
+  "navHome": "Home",
+  "navSales": "Sales",
+  "navPurchasing": "Purchasing",
+  "navProducts": "Products",
+  "navCustomers": "Customers",
+  "navMoney": "Finance",
+  "navReports": "Reports",
+  "navSettings": "Settings",
+  "posBadge": "POS",
+  "operator": "Operator",
+  "cashier": "Cashier",
+  "lockTerminal": "Lock Terminal / Sign Out",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "submit": "Submit",
+  "confirm": "Confirm",
+  "close": "Close",
+  "search": "Search",
+  "filter": "Filter",
+  "refresh": "Refresh",
+  "print": "Print",
+  "status": "Status",
+  "details": "Details",
+  "actions": "Actions",
+  "all": "All",
+  "active": "Active",
+  "inactive": "Inactive",
+  "yes": "Yes",
+  "no": "No",
+  "back": "Back",
+  "next": "Next",
+  "done": "Done",
+  "loading": "Loading...",
+  "error": "Error",
+  "success": "Success",
+  "retry": "Retry",
+  "warning": "Warning",
+  "reset": "Reset",
+  "newLabel": "New",
+  "add": "Add",
+  "remove": "Remove",
+  "select": "Select",
+  "clear": "Clear",
+  "total": "Total",
+  "subtotal": "Subtotal",
+  "notes": "Notes",
+  "description": "Description",
+  "date": "Date",
+  "time": "Time",
+  "amount": "Amount",
+  "quantity": "Qty",
+  "rate": "Rate",
+  "price": "Price",
+  "balance": "Balance",
+  "discount": "Discount",
+  "vatTax": "VAT / Tax",
+  "paid": "Paid",
+  "unpaid": "Unpaid",
+  "partial": "Partial",
+  "due": "Due",
+  "returns": "Returns",
+  "loginTitle": "TILLPOST",
+  "loginSubtitle": "RETAIL POINT OF SALE & INVENTORY",
+  "selectCashier": "Select Cashier / Operator",
+  "operatorPasswordPin": "Operator Password or PIN",
+  "enterOperatorPasswordPin": "Enter operator password or PIN",
+  "signIn": "SIGN IN",
+  "forgotPassword": "Forgot / Reset Password",
+  "securitySetupRequired": "Security Setup Required",
+  "securitySetupDesc": "This terminal requires first-time configuration of operator and master security credentials.",
+  "setupCredentialsNow": "SETUP CREDENTIALS NOW",
+  "startingShopEngine": "Starting Shop Engine...",
+  "reconnectNow": "RECONNECT NOW",
+  "credentialRecoveryTitle": "CREDENTIAL RECOVERY & RESET",
+  "forgotOperatorPin": "Forgot Operator PIN",
+  "forgotMasterPassword": "Forgot Master Password",
+  "resetOperatorPin": "RESET OPERATOR PIN",
+  "resetMasterControl": "RESET MASTER CONTROL",
+  "language": "Language",
+  "english": "English",
+  "bangla": "বাংলা",
+  "posSearchHint": "Search clothing by name, SKU, or barcode...",
+  "cart": "Cart",
+  "cartItems": "Cart Items",
+  "cartEmpty": "Cart is empty",
+  "scanBarcodeOrSelect": "Scan a barcode or search by name to add garments.",
+  "holdCart": "Hold Cart",
+  "recallCart": "Recall Cart",
+  "clearCart": "Clear Cart",
+  "netPayable": "Net Payable",
+  "tenderPayment": "Tender Payment",
+  "exactAmount": "Exact",
+  "confirmSale": "CONFIRM SALE",
+  "newSale": "NEW SALE [Enter / Esc]",
+  "receiptQueuedForDelivery": "Receipt queued for delivery",
+  "guestCheckoutNoDetails": "Guest Checkout (No details)",
+  "closeNewSale": "[Esc] Close / New Sale",
+  "printOptionalThermal": "[Print] (Optional Thermal)",
+  "digitalReceipt": "RECEIPT TICKET",
+  "reprintReceipt": "Reprint Receipt",
+  "openDrawerShift": "Open Cash Drawer Shift",
+  "closeDrawerShift": "Close Drawer Shift",
+  "shiftActive": "REGISTER: OPEN",
+  "shiftClosed": "SHIFT: CLOSED",
+  "drawerCash": "Drawer Cash",
+  "openingCount": "Opening Cash Count",
+  "closingCount": "Closing Cash Count",
+  "expectedCash": "Expected Cash",
+  "actualCash": "Actual Physical Cash",
+  "variance": "Discrepancy / Variance",
+  "varianceReason": "Reason for Discrepancy",
+  "varianceNote": "Supervisor approval is required when physical cash differs from system expected balance.",
+  "customerPhone": "Customer Mobile Number",
+  "walkInCustomer": "Walk-in Customer",
+  "quickAddCustomer": "Quick Add Customer",
+  "changeDue": "Change Due",
+  "cash": "Cash",
+  "bKash": "bKash",
+  "nagad": "Nagad",
+  "card": "Card",
+  "splitPayment": "Split / Multi-tender",
+  "itemAdded": "Item added to cart",
+  "outOfStock": "Out of Stock",
+  "insufficientStock": "Insufficient Stock",
+  "applyDiscount": "Apply Discount",
+  "maxDiscountExceeded": "Discount exceeds allowed limit",
+  "salesHistory": "Sales Invoices",
+  "searchInvoices": "Search invoices by number or customer...",
+  "allInvoices": "All Invoices",
+  "invoiceNumber": "Invoice #",
+  "customer": "Customer",
+  "itemsCount": "Items",
+  "invoiceTotal": "Invoice Total",
+  "paymentStatus": "Payment Status",
+  "salesReturn": "Process Return & Exchange",
+  "returnQuantity": "Return Quantity",
+  "returnReason": "Reason for Return",
+  "refundAmount": "Refund Amount",
+  "restockInventory": "Replenish Inventory (Restock)",
+  "confirmReturn": "Confirm Return",
+  "calendarView": "Calendar View",
+  "invoicesView": "Invoices View",
+  "purchasingTitle": "Purchasing & Suppliers",
+  "purchaseMemo": "Purchase Memo",
+  "newPurchaseMemo": "Record Purchase",
+  "wholesaleVendor": "Wholesale Vendor",
+  "sourceMarket": "Market / Source",
+  "memoNumber": "Memo Number",
+  "buyingPrice": "Wholesale Buying Price",
+  "transportExpense": "Transport / Porter Expense",
+  "otherExpenses": "Other Costs",
+  "landedCost": "Net Landed Cost",
+  "intakeStock": "Intake Stock into Warehouse",
+  "confirmIntake": "Confirm Inventory Intake",
+  "vendorDirectory": "Supplier / Vendor Directory",
+  "addVendor": "Add Vendor",
+  "productCatalog": "Products & Catalog",
+  "addProduct": "Add Product",
+  "editProduct": "Edit Product",
+  "barcodeStudio": "Barcode Studio",
+  "sizeProfiles": "Dynamic Size Profiles",
+  "category": "Category",
+  "brandCompany": "Brand / Company",
+  "quality": "Quality Tier",
+  "color": "Color",
+  "size": "Size",
+  "sellingPrice": "Selling Price (MRP)",
+  "inStock": "In Stock",
+  "lowStock": "Low Stock",
+  "stockLevel": "Stock Level",
+  "printBarcodeLabels": "Print Barcode Labels",
+  "customerDirectory": "Customer Directory (CRM)",
+  "btnRegisterCashier": "REGISTER CASHIER",
+  "addCustomer": "Add Customer",
+  "customerName": "Full Name",
+  "mobile": "Mobile",
+  "customerGroup": "Customer Group",
+  "creditLimit": "Credit Limit",
+  "halkhataDues": "Halkhata Dues (A/R)",
+  "recordDuesPayment": "Record Dues Collection",
+  "loyaltyPoints": "Loyalty Points",
+  "pointsAvailable": "Points Available",
+  "redeemPoints": "Redeem Points",
+  "purchaseHistory": "Purchase History",
+  "moneyOps": "Finance",
+  "overview": "Overview",
+  "cashbook": "Cashbook",
+  "drawerReconciliation": "Drawer Reconciliation",
+  "quickExpense": "Quick Shop Expense",
+  "receiveAndPay": "Receive & Pay",
+  "cashTransfers": "Transfers",
+  "bankWallets": "Bank & Wallets",
+  "loansEquity": "Loans & Capital",
+  "budgets": "Budgets",
+  "payables": "Payables (A/P)",
+  "accountingPolicy": "Policy",
+  "cashInHand": "Cash in Hand",
+  "bankBalance": "Bank Balances",
+  "mfsBalance": "bKash / Nagad",
+  "totalLiquidFunds": "Total Available Funds",
+  "recordExpense": "Record Shop Expense",
+  "expenseCategory": "Expense Category",
+  "transferMoney": "Transfer Funds",
+  "reportsAndBI": "Business Intelligence & Reports",
+  "executiveSummary": "Executive Summary",
+  "salesAndProfit": "Sales & Profit",
+  "productPerformance": "Product Performance",
+  "stockHealth": "Stock Health & Dead Stock",
+  "customerHalkhata": "Halkhata Analysis",
+  "financialHealth": "Financial Health",
+  "dataHealth": "Data Health",
+  "aiAssistant": "AI Decision Assistant",
+  "revenue": "Revenue",
+  "grossProfit": "Gross Profit",
+  "netProfit": "Net Profit",
+  "cogs": "Cost of Goods Sold (COGS)",
+  "deadStock": "Dead Stock",
+  "topSelling": "Top Selling Garments",
+  "askAiQuestion": "Ask AI a question about your shop...",
+  "suggestions": "Strategic Suggestions",
+  "settings": "System Settings",
+  "storeProfile": "Store Profile",
+  "staffManagement": "Cashier & Staff Management",
+  "terminalSettings": "Terminal & Outlets",
+  "securitySettings": "Security & Authorization",
+  "uiCustomization": "UI Customization",
+  "businessControls": "Business Controls",
+  "systemDiagnostics": "Diagnostics",
+  "storeName": "Store Name",
+  "taxId": "Tax / BIN ID",
+  "phone": "Phone Number",
+  "address": "Address",
+  "website": "Website",
+  "addCashier": "Add Cashier",
+  "permissions": "Permissions & Access",
+  "defaultWarehouse": "Default Warehouse",
+  "receiptWidth": "Receipt Width",
+  "discountPolicies": "Discount Policies",
+  "reorderModules": "Reorder Modules",
+  "savePreferences": "Save UI Preferences",
+  "resetDefaults": "Reset to Default",
+  "connRefused": "Cannot connect to server. Check network connection.",
+  "invalidPin": "Invalid operator password or PIN.",
+  "accessDenied": "Access Denied: You do not have permission for this action.",
+  "saleSuccess": "Sale completed successfully.",
+  "drawerOpened": "Cash drawer shift opened successfully.",
+  "drawerClosed": "Cash drawer shift closed successfully.",
+  "itemNotFound": "Item not found for this barcode.",
+  "backToPos": "Back to POS",
+  "returnToPos": "Return to POS [Home]",
+  "importSales": "Import Sales",
+  "importPurchases": "Import Purchases",
+  "exportReport": "Export Report",
+  "dismiss": "Dismiss",
+  "noDataFound": "No records found",
+  "searchHint": "Search...",
+  "saveChanges": "Save Changes",
+  "tableInvoice": "INVOICE #",
+  "tableCustomer": "CUSTOMER",
+  "tableItems": "ITEMS",
+  "tableTotal": "TOTAL",
+  "tableTotalAmount": "TOTAL AMOUNT",
+  "tableOutstanding": "OUTSTANDING",
+  "tableStatus": "STATUS",
+  "tableActions": "ACTIONS",
+  "tableStaffMember": "STAFF MEMBER",
+  "tableDesignation": "DESIGNATION",
+  "tablePhone": "CONTACT / PHONE",
+  "tableErpnextId": "ERPNEXT ID",
+  "tablePinAuth": "PIN / AUTH",
+  "tableVendor": "SUPPLIER / VENDOR",
+  "tableDate": "DATE",
+  "tableItemCode": "ITEM CODE",
+  "tableItemName": "ITEM NAME",
+  "tableCategory": "CATEGORY",
+  "tableSize": "SIZE",
+  "tableMrp": "MRP (RETAIL)",
+  "tableStock": "STOCK",
+  "tableCreditLimit": "CREDIT LIMIT",
+  "tableLoyaltyPoints": "POINTS",
+  "tableDues": "HALKHATA DUES",
+  "cashierManagement": "Cashier Management",
+  "activeStaffCount": "Active Staff",
+  "allStaffCount": "All Staff",
+  "registerNewCashier": "Register New Cashier",
+  "registerStaffSubtitle": "Register staff to assign sales, manage permissions, and provide a secure personal PIN.",
+  "staffFullName": "Staff Full Name",
+  "designationRole": "Designation",
+  "cellPhone": "Cell / Phone",
+  "personalEmail": "Personal Email",
+  "pinAuthBadge": "PIN",
+  "editStaffProfile": "Edit Staff Profile",
+  "staffPermissionsTitle": "Permissions & Access",
+  "setStaffPinTitle": "Set 4-Digit Personal PIN",
+  "setStaffPinSubtitle": "Set a secret 4-digit PIN to quickly sign in at the POS counter.",
+  "newPin": "New 4-Digit PIN",
+  "confirmPin": "Confirm 4-Digit PIN",
+  "savePin": "SET PIN",
+  "removeCashierTitle": "Remove Cashier",
+  "removeCashierConfirm": "Are you sure you want to remove/deactivate this cashier?",
+  "deactivate": "DEACTIVATE",
+  "cashierPreset": "Cashier Preset (POS & Sales)",
+  "managerPreset": "Full Manager Preset",
+  "quickAccessPresets": "Quick Access Presets:",
+  "periodToday": "Today",
+  "periodYesterday": "Yesterday",
+  "period7Days": "Last 7 Days",
+  "period30Days": "Last 30 Days",
+  "periodThisMonth": "This Month",
+  "periodThisYear": "This Year",
+  "periodCustom": "Custom Range",
+  "tabInvoices": "Invoices",
+  "tabCalendar": "Calendar",
+  "tabPurchases": "Purchase Invoices",
+  "tabSuppliersNotebook": "Suppliers & Vendors (Notebook)",
+  "tabCatalogHierarchy": "Catalog & Hierarchy",
+  "tabStockBatches": "Stock & Inventory",
+  "tabBarcodeStudio": "Barcode Generator",
+  "tabOverviewInsights": "Overview & Insights",
+  "tabSalesProfit": "Sales & Profit",
+  "tabInventoryIntel": "Inventory Intelligence",
+  "tabPurchasingCosts": "Purchasing & Costs",
+  "tabCustomerHalkhata": "Customer & Halkhata",
+  "tabFinancialHealth": "Financial Health",
+  "tabDataHealth": "Data Health",
+  "tabAiAssistant": "AI Assistant",
+  "tabCashbook": "Cashbook",
+  "tabReconciliation": "Cash Reconciliation",
+  "tabExpenses": "Expenses",
+  "tabReceivePay": "Receive & Pay",
+  "tabTransfers": "Transfers & Settlements",
+  "tabVerification": "Account Verification",
+  "tabLoansCapital": "Loans & Equity",
+  "tabBudgets": "Recurring & Budgets",
+  "tabPayables": "Purchasing Payables",
+  "tabPolicyControls": "Policy & Settings",
+  "cashTender": "CASH TENDER",
+  "checkoutPayment": "CHECKOUT & PAYMENT",
+  "memberBadge": "★ Member",
+  "cashTendered": "CASH TENDERED",
+  "totalPayableLabel": "TOTAL PAYABLE",
+  "shortfall": "SHORTFALL",
+  "quickCashExact": "Exact",
+  "confirmSaleEnter": "CONFIRM SALE [Enter]",
+  "processSalesReturnTitle": "Process Sales Return & Exchange",
+  "exchangeItem": "Exchange for Other Item",
+  "cancelInvoiceTitle": "Cancel Sales Invoice",
+  "cancelInvoicePrompt": "Are you sure you want to cancel this invoice? This will reverse GL entries and restore stock.",
+  "statusSuspended": "Suspended",
+  "statusLeft": "Left",
+  "dialogDigitalReceipt": "DIGITAL RECEIPT",
+  "@dialogDigitalReceipt": {
+    "description": "Title of the digital receipt preview dialog"
+  },
+  "productConfirmationTitle": "PRODUCT CONFIRMATION",
+  "@productConfirmationTitle": {
+    "description": "Header title of the product confirmation modal on POS scan"
+  },
+  "scanVerifiedViaErpnext": "Scan Verified via ERPNext",
+  "@scanVerifiedViaErpnext": {
+    "description": "Subtitle indicating ERPNext backend scan verification"
+  },
+  "productSkuBadge": "SKU: {code}",
+  "@productSkuBadge": {
+    "description": "SKU badge in product confirmation dialog",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "productBarcodeBadge": "Barcode: {code}",
+  "@productBarcodeBadge": {
+    "description": "Barcode badge in product confirmation dialog",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "productGroupBadge": "Group: {group}",
+  "@productGroupBadge": {
+    "description": "Item group badge in product confirmation dialog",
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "productStockBadge": "Stock: {count} {uom}",
+  "@productStockBadge": {
+    "description": "Stock availability badge in product confirmation dialog",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      },
+      "uom": {
+        "type": "String"
+      }
+    }
+  },
+  "productOutOfStockBadge": "Out of Stock (0 {uom})",
+  "@productOutOfStockBadge": {
+    "description": "Out of stock warning badge in product confirmation dialog",
+    "placeholders": {
+      "uom": {
+        "type": "String"
+      }
+    }
+  },
+  "unitPrice": "Unit Price",
+  "@unitPrice": {
+    "description": "Unit price label"
+  },
+  "quantityToAdd": "Quantity to Add",
+  "@quantityToAdd": {
+    "description": "Quantity to add label in product confirmation dialog"
+  },
+  "cancelEsc": "CANCEL [Esc]",
+  "@cancelEsc": {
+    "description": "Cancel button with Esc shortcut indicator"
+  },
+  "addToCartEnter": "ADD TO CART [Enter] (৳ {amount})",
+  "@addToCartEnter": {
+    "description": "Add to cart button with Enter shortcut indicator and total amount",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "saleRecordedOffline": "⚡ Sale recorded offline ({txId}). Queued for sync.",
+  "@saleRecordedOffline": {
+    "description": "Offline sale confirmation notice banner",
+    "placeholders": {
+      "txId": {
+        "type": "String"
+      }
+    }
+  },
+  "redeemLoyaltyPoints": "Redeem Loyalty Points",
+  "@redeemLoyaltyPoints": {
+    "description": "Checkbox title for redeeming customer loyalty points"
+  },
+  "loyaltyPointsAvailable": "{points} pts available",
+  "@loyaltyPointsAvailable": {
+    "description": "Available loyalty points summary",
+    "placeholders": {
+      "points": {
+        "type": "String"
+      }
+    }
+  },
+  "applyLoyaltyDiscount": "Apply {points} pts for ৳{discount} discount on this bill",
+  "@applyLoyaltyDiscount": {
+    "description": "Loyalty points redemption explanation",
+    "placeholders": {
+      "points": {
+        "type": "String"
+      },
+      "discount": {
+        "type": "String"
+      }
+    }
+  },
+  "netAmountDue": "Net Amount Due",
+  "@netAmountDue": {
+    "description": "Net amount due header in cash tender modal"
+  },
+  "paymentAmountMode": "Payment Amount ({mode}):",
+  "@paymentAmountMode": {
+    "description": "Payment amount label with payment mode name",
+    "placeholders": {
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "transactionIdOptional": "{mode} Transaction ID / Ref No (Optional)",
+  "@transactionIdOptional": {
+    "description": "MFS or card transaction ID text field label",
+    "placeholders": {
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "transactionIdHint": "e.g. 9J47AB12 or POS slip number",
+  "@transactionIdHint": {
+    "description": "Placeholder hint for transaction ID"
+  },
+  "enterShortcut": "[Enter]",
+  "@enterShortcut": {
+    "description": "Enter shortcut badge"
+  },
+  "splitPaymentTenders": "Split Payment Tenders",
+  "@splitPaymentTenders": {
+    "description": "Header for split payment breakdown rows"
+  },
+  "addTenderRow": "Add Tender Row",
+  "@addTenderRow": {
+    "description": "Button to add a split tender line"
+  },
+  "txnIdRefHint": "Txn ID / Ref",
+  "@txnIdRefHint": {
+    "description": "Compact hint for split tender transaction reference"
+  },
+  "splitTenderSummary": "Tendered: ৳{tendered} / Due: ৳{due}",
+  "@splitTenderSummary": {
+    "description": "Running split tender total vs payable status",
+    "placeholders": {
+      "tendered": {
+        "type": "String"
+      },
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "splitTenderShortfallError": "Total split tendered (৳ {tendered}) is less than total payable (৳ {payable}).",
+  "@splitTenderShortfallError": {
+    "description": "Error message when split tender total is insufficient",
+    "placeholders": {
+      "tendered": {
+        "type": "String"
+      },
+      "payable": {
+        "type": "String"
+      }
+    }
+  },
+  "openCashDrawerShift": "Open Cash Drawer Shift",
+  "@openCashDrawerShift": {
+    "description": "Dialog title for opening a physical cash drawer shift"
+  },
+  "openDrawerShiftDesc": "Tillpost software-managed physical table drawer shift. Enter the starting cash counted inside the physical drawer.",
+  "@openDrawerShiftDesc": {
+    "description": "Description explaining table drawer shift opening"
+  },
+  "openingCashBalanceLabel": "Opening Cash Balance (৳)",
+  "@openingCashBalanceLabel": {
+    "description": "Label for opening cash input"
+  },
+  "openingNotesLabel": "Opening Notes (Optional)",
+  "@openingNotesLabel": {
+    "description": "Label for opening shift notes"
+  },
+  "cancelUpper": "CANCEL",
+  "@cancelUpper": {
+    "description": "All caps cancel button"
+  },
+  "startShift": "START SHIFT",
+  "@startShift": {
+    "description": "Start drawer shift button label"
+  },
+  "failedWithError": "Failed: {error}",
+  "@failedWithError": {
+    "description": "Error notification prefix",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "drawerReconciliationTitle": "Cash Drawer Shift Reconciliation",
+  "@drawerReconciliationTitle": {
+    "description": "Reconciliation modal title"
+  },
+  "sessionOpenedBy": "Session: {session} • Opened by: {operator}",
+  "@sessionOpenedBy": {
+    "description": "Drawer session metadata summary",
+    "placeholders": {
+      "session": {
+        "type": "String"
+      },
+      "operator": {
+        "type": "String"
+      }
+    }
+  },
+  "actualCountedCashLabel": "Actual Counted Cash in Physical Drawer (৳)",
+  "@actualCountedCashLabel": {
+    "description": "Closing count input label"
+  },
+  "drawerVarianceLabel": "Drawer Variance:",
+  "@drawerVarianceLabel": {
+    "description": "Drawer discrepancy header"
+  },
+  "discrepancyReasonLabel": "Discrepancy Reason",
+  "@discrepancyReasonLabel": {
+    "description": "Reason selector for cash shortage/surplus"
+  },
+  "reasonNormalBalancing": "Normal balancing (No variance)",
+  "@reasonNormalBalancing": {
+    "description": "Discrepancy reason: balanced"
+  },
+  "reasonCashShortage": "Cash shortage",
+  "@reasonCashShortage": {
+    "description": "Discrepancy reason: cash shortage"
+  },
+  "reasonIncorrectChange": "Incorrect change given",
+  "@reasonIncorrectChange": {
+    "description": "Discrepancy reason: incorrect change"
+  },
+  "reasonCashSurplus": "Cash surplus",
+  "@reasonCashSurplus": {
+    "description": "Discrepancy reason: cash surplus"
+  },
+  "reasonCustomerTip": "Customer tip / round-off",
+  "@reasonCustomerTip": {
+    "description": "Discrepancy reason: tip or round off"
+  },
+  "reasonOther": "Other reason",
+  "@reasonOther": {
+    "description": "Discrepancy reason: other"
+  },
+  "closingNotesLabel": "Closing Shift Notes (Optional)",
+  "@closingNotesLabel": {
+    "description": "Label for closing shift notes"
+  },
+  "keepOpen": "KEEP OPEN",
+  "@keepOpen": {
+    "description": "Button to dismiss reconciliation without closing shift"
+  },
+  "closeDrawerEndShift": "CLOSE DRAWER & END SHIFT",
+  "@closeDrawerEndShift": {
+    "description": "Button to close drawer and submit reconciliation"
+  },
+  "noCashierRegistered": "No cashier registered. Please register a cashier in Settings → Cashiers first.",
+  "@noCashierRegistered": {
+    "description": "Warning when no cashiers exist in the system"
+  },
+  "selectActiveCashier": "Select Active Cashier",
+  "@selectActiveCashier": {
+    "description": "Cashier selection dialog title"
+  },
+  "selectCashierPrompt": "Please select which cashier is processing this POS transaction:",
+  "@selectCashierPrompt": {
+    "description": "Cashier prompt description"
+  },
+  "cashierLabel": "Cashier:",
+  "@cashierLabel": {
+    "description": "Cashier prefix label"
+  },
+  "unassigned": "Unassigned",
+  "@unassigned": {
+    "description": "Unassigned cashier indicator"
+  },
+  "addPlus": "+ Add",
+  "@addPlus": {
+    "description": "Add button with plus prefix"
+  },
+  "selectCashierDropdown": "Select Cashier ▼",
+  "@selectCashierDropdown": {
+    "description": "Dropdown label to select cashier"
+  },
+  "managerMasterPasswordLabel": "Manager Master Password",
+  "@managerMasterPasswordLabel": {
+    "description": "Elevation password prompt label"
+  },
+  "authorizeUpper": "AUTHORIZE",
+  "@authorizeUpper": {
+    "description": "Elevation approval button label"
+  },
+  "percentageDiscountsDisabled": "Percentage discounts are disabled by store policy.",
+  "@percentageDiscountsDisabled": {
+    "description": "Policy error when percentage discounts are locked"
+  },
+  "flatDiscountsDisabled": "Fixed amount discounts are disabled by store policy.",
+  "@flatDiscountsDisabled": {
+    "description": "Policy error when flat discounts are locked"
+  },
+  "discountExceedsMaxPercent": "Discount exceeds maximum limit of {limit}%.",
+  "@discountExceedsMaxPercent": {
+    "description": "Policy error when percentage discount exceeds limit",
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "discountExceedsMaxFlat": "Discount exceeds maximum limit of ৳{limit}.",
+  "@discountExceedsMaxFlat": {
+    "description": "Policy error when flat discount exceeds limit",
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "managerAuthDeclined": "Manager authorization declined.",
+  "@managerAuthDeclined": {
+    "description": "Error banner when manager elevation is rejected"
+  },
+  "scannerTitle": "SCANNER",
+  "@scannerTitle": {
+    "description": "Scanner workstation card header"
+  },
+  "f2Shortcut": "[F2]",
+  "@f2Shortcut": {
+    "description": "F2 keyboard shortcut chip"
+  },
+  "scanBarcodeHint": "Scan or type barcode (e.g. FER01001)...",
+  "@scanBarcodeHint": {
+    "description": "Input hint for barcode scanner field"
+  },
+  "quickCatalogTitle": "QUICK CATALOG (MANUAL FALLBACK)",
+  "@quickCatalogTitle": {
+    "description": "Manual quick product chips header"
+  },
+  "keyboardShortcutsTitle": "KEYBOARD SHORTCUTS",
+  "@keyboardShortcutsTitle": {
+    "description": "Shortcuts cheat-sheet header"
+  },
+  "keyboardShortcutsHelp": "[/] or [F2] Search • [F12] Pay • [Alt+1..3] Tabs • [Esc] Cancel",
+  "@keyboardShortcutsHelp": {
+    "description": "Keybinding cheat-sheet line"
+  },
+  "exchangePolicyNotice": "7-Day Exchange Policy with invoice & tags attached.",
+  "@exchangePolicyNotice": {
+    "description": "Store return and exchange policy reminder"
+  },
+  "customerTitle": "CUSTOMER",
+  "@customerTitle": {
+    "description": "Customer card header"
+  },
+  "skip": "Skip",
+  "@skip": {
+    "description": "Skip customer lookup button"
+  },
+  "memberStarBadge": "★ Member",
+  "@memberStarBadge": {
+    "description": "Registered customer loyalty badge"
+  },
+  "customerPointsBadge": "★ {pts} pts (৳{val})",
+  "@customerPointsBadge": {
+    "description": "Points value badge",
+    "placeholders": {
+      "pts": {
+        "type": "String"
+      },
+      "val": {
+        "type": "String"
+      }
+    }
+  },
+  "customerDueBadge": "Due: ৳{due}",
+  "@customerDueBadge": {
+    "description": "Customer outstanding dues badge",
+    "placeholders": {
+      "due": {
+        "type": "String"
+      }
+    }
+  },
+  "customerMobileBadge": "Mobile: {phone}",
+  "@customerMobileBadge": {
+    "description": "Customer phone badge",
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "customerEmailBadge": "Email: {email}",
+  "@customerEmailBadge": {
+    "description": "Customer email badge",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "customerDobBadge": "DOB: {dob}",
+  "@customerDobBadge": {
+    "description": "Customer birthday badge",
+    "placeholders": {
+      "dob": {
+        "type": "String"
+      }
+    }
+  },
+  "clearCustomerTooltip": "Clear Customer",
+  "@clearCustomerTooltip": {
+    "description": "Tooltip to detach selected customer from cart"
+  },
+  "guestNoPhone": "Guest / No phone registered",
+  "@guestNoPhone": {
+    "description": "Walk-in customer sub-label"
+  },
+  "lookupMobileNumberTitle": "LOOKUP OR ENTER MOBILE NUMBER",
+  "@lookupMobileNumberTitle": {
+    "description": "Customer search input header"
+  },
+  "customerSearchHint": "e.g. 01711000111 or name...",
+  "@customerSearchHint": {
+    "description": "Customer phone/name search field hint"
+  },
+  "quickCreateCustomerTitle": "QUICK CREATE CUSTOMER",
+  "@quickCreateCustomerTitle": {
+    "description": "Quick customer creation accordion header"
+  },
+  "customerNameLabel": "Customer Name",
+  "@customerNameLabel": {
+    "description": "Name input label for new customer"
+  },
+  "emailOptionalLabel": "Email Address (Optional)",
+  "@emailOptionalLabel": {
+    "description": "Email input label for new customer"
+  },
+  "dobOptionalLabel": "Date of Birth (YYYY-MM-DD, Optional)",
+  "@dobOptionalLabel": {
+    "description": "Birthdate input label for new customer"
+  },
+  "notesOptionalLabel": "WhatsApp / Telegram / Notes",
+  "@notesOptionalLabel": {
+    "description": "Notes input label for new customer"
+  },
+  "saveSelectCustomer": "SAVE & SELECT CUSTOMER",
+  "@saveSelectCustomer": {
+    "description": "Button to save new customer and attach to cart"
+  },
+  "searchCustomerHelp1": "Search customer by mobile number or name.",
+  "@searchCustomerHelp1": {
+    "description": "Customer search instructional line 1"
+  },
+  "searchCustomerHelp2": "Unregistered numbers can be saved with one click.",
+  "@searchCustomerHelp2": {
+    "description": "Customer search instructional line 2"
+  },
+  "saleInformationTitle": "SALE INFORMATION",
+  "@saleInformationTitle": {
+    "description": "Sale context card header"
+  },
+  "storeBranchLabel": "Store Branch:",
+  "@storeBranchLabel": {
+    "description": "Store branch metadata label"
+  },
+  "dhakaFlagshipOutlet": "Dhaka Flagship Outlet",
+  "@dhakaFlagshipOutlet": {
+    "description": "Default shop outlet name"
+  },
+  "priceListLabel": "Price List:",
+  "@priceListLabel": {
+    "description": "Price list metadata label"
+  },
+  "standardSellingBdt": "Standard Selling (BDT ৳)",
+  "@standardSellingBdt": {
+    "description": "Default price list value"
+  },
+  "invoiceTypeLabel": "Invoice Type:",
+  "@invoiceTypeLabel": {
+    "description": "Invoice type metadata label"
+  },
+  "nativePosSalesInvoice": "Native POS Sales Invoice",
+  "@nativePosSalesInvoice": {
+    "description": "ERPNext POS invoice type description"
+  },
+  "currentCartTitle": "CURRENT CART",
+  "@currentCartTitle": {
+    "description": "Shopping cart pane header"
+  },
+  "flatDiscountToggle": "৳ Flat",
+  "@flatDiscountToggle": {
+    "description": "Flat amount discount toggle button"
+  },
+  "percentDiscountToggle": "% Pct",
+  "@percentDiscountToggle": {
+    "description": "Percentage discount toggle button"
+  },
+  "payCheckoutWithTotal": "PAY / CHECKOUT (৳ {total}) [F12]",
+  "@payCheckoutWithTotal": {
+    "description": "Primary POS checkout button with total and F12 shortcut",
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "cartEmptyUpper": "CART EMPTY",
+  "@cartEmptyUpper": {
+    "description": "Disabled checkout button label when cart is empty"
+  },
+  "removeTooltip": "Remove",
+  "@removeTooltip": {
+    "description": "Remove line item button tooltip"
+  },
+  "offlineQueueTitle": "Offline Sales Queue & Sync Log",
+  "@offlineQueueTitle": {
+    "description": "Offline drawer title"
+  },
+  "offlineQueueSubtitle": "Local write-ahead log for load shedding resilience",
+  "@offlineQueueSubtitle": {
+    "description": "Offline drawer subtitle"
+  },
+  "syncNow": "SYNC NOW",
+  "@syncNow": {
+    "description": "Button to trigger immediate offline sync"
+  },
+  "scansCount": "{count} scans",
+  "@scansCount": {
+    "description": "Number of companion mobile scanner scans",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "pruneSynced": "Prune Synced",
+  "@pruneSynced": {
+    "description": "Button to prune completed offline queue records"
+  },
+  "noOfflineTxns": "No offline transactions in queue.",
+  "@noOfflineTxns": {
+    "description": "Empty state label for offline queue"
+  },
+  "offlineQueueFooterNotice": "ERPNext remains single accounting truth. Queue automatically manages idempotency.",
+  "@offlineQueueFooterNotice": {
+    "description": "Offline queue accounting integrity note"
+  },
+  "offlineTxnItemDesc": "Customer: {cust} • Cashier: {cashier} • {count} item(s)",
+  "@offlineTxnItemDesc": {
+    "description": "Offline queue transaction line summary",
+    "placeholders": {
+      "cust": {
+        "type": "String"
+      },
+      "cashier": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "erpnextInvoiceIdDesc": "ERPNext Invoice: {id}",
+  "@erpnextInvoiceIdDesc": {
+    "description": "Synced ERPNext invoice identifier",
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineTxnErrorDesc": "Error: {err}",
+  "@offlineTxnErrorDesc": {
+    "description": "Offline sync error description",
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentMethodUpper": "PAYMENT METHOD",
+  "@paymentMethodUpper": {
+    "description": "Payment method header in tender modal"
+  },
+  "splitModeActive": "SPLIT (Cash+MFS)",
+  "@splitModeActive": {
+    "description": "Active split payment toggle badge"
+  },
+  "splitPaymentToggle": "Split Payment",
+  "@splitPaymentToggle": {
+    "description": "Split payment toggle button label"
+  },
+  "cashReceivedFromCustomer": "CASH RECEIVED FROM CUSTOMER",
+  "@cashReceivedFromCustomer": {
+    "description": "Tender modal cash received label"
+  },
+  "cancelWithEsc": "Cancel [Esc]",
+  "@cancelWithEsc": {
+    "description": "Cancel button with Esc key label"
+  },
+  "splitChangeAmount": "Change: ৳{amount}",
+  "@splitChangeAmount": {
+    "description": "Change amount in split tender summary",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "splitShortfallAmount": "Shortfall: -৳{amount}",
+  "@splitShortfallAmount": {
+    "description": "Shortfall amount in split tender summary",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "itemAddedStatus": "Added: {name} (x{qty}) - ৳{total}",
+  "@itemAddedStatus": {
+    "description": "Banner message when item added to cart",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "qty": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "customerSelectedStatus": "Customer selected: {name}",
+  "@customerSelectedStatus": {
+    "description": "Banner message when customer selected",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "continuingWalkInStatus": "Continuing as Walk-in Customer",
+  "@continuingWalkInStatus": {
+    "description": "Banner message when continuing as walk-in"
+  },
+  "customerCreatedStatus": "Customer created: {name}{member}",
+  "@customerCreatedStatus": {
+    "description": "Banner message when customer created",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "member": {
+        "type": "String"
+      }
+    }
+  },
+  "failedCreateCustomer": "Failed to create customer.",
+  "@failedCreateCustomer": {
+    "description": "Error message when customer creation fails"
+  },
+  "failedCreateCustomerError": "Failed to create customer: {error}",
+  "@failedCreateCustomerError": {
+    "description": "Error message with details when customer creation fails",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "managerApprovalRequired": "Manager Approval Required",
+  "@managerApprovalRequired": {
+    "description": "Title of manager authorization dialog"
+  },
+  "managerDiscountApprovalReason": "Discount of {discount} exceeds cashier limit. Manager authorization required.",
+  "@managerDiscountApprovalReason": {
+    "description": "Reason for manager discount approval",
+    "placeholders": {
+      "discount": {
+        "type": "String"
+      }
+    }
+  },
+  "belowBuyingPriceTitle": "Below buying price",
+  "belowBuyingPriceReason": "This discount sells the cart below what it cost (৳{cost}). Enter the master password to allow it.",
+  "@belowBuyingPriceReason": {
+    "placeholders": {
+      "cost": {
+        "type": "String"
+      }
+    }
+  },
+  "passwordRequired": "Password required",
+  "@passwordRequired": {
+    "description": "Validation error when manager password is empty"
+  },
+  "invalidManagerPassword": "Invalid manager password",
+  "@invalidManagerPassword": {
+    "description": "Validation error when manager password is wrong"
+  },
+  "syncPendingCount": "Sync Pending ({count})",
+  "@syncPendingCount": {
+    "description": "Button label to sync pending sales with count",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "totalLogged": "Total Logged",
+  "@totalLogged": {
+    "description": "Metric label for total logged offline sales"
+  },
+  "pendingSync": "Pending Sync",
+  "@pendingSync": {
+    "description": "Metric label for pending sync offline sales"
+  },
+  "requiresAttention": "Requires Attention",
+  "@requiresAttention": {
+    "description": "Metric label for offline sales requiring attention"
+  },
+  "syncing": "Syncing...",
+  "@syncing": {
+    "description": "Sync in progress status"
+  },
+  "syncAlertCount": "Sync alert ({count})",
+  "@syncAlertCount": {
+    "description": "Pill label when sync has alerts",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "saleWaitingToSync": "1 sale waiting to sync",
+  "@saleWaitingToSync": {
+    "description": "Pill label showing 1 pending sync sale"
+  },
+  "salesWaitingToSync": "{count} sales waiting to sync",
+  "@salesWaitingToSync": {
+    "description": "Pill label showing pending sync sales count",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "allSalesSynced": "All sales synced",
+  "lanConnected": "LAN Connected",
+  "tailscaleSynced": "Tailscale Synced",
+  "offlineQueueActive": "Offline Queue Active ({count} pending)",
+  "@offlineQueueActive": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentWaitingAlert": "Waiting for {mode} payment alert…",
+  "@paymentWaitingAlert": {
+    "placeholders": {
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentAlertMatched": "Payment received · {trxId} · completing…",
+  "@paymentAlertMatched": {
+    "placeholders": {
+      "trxId": {
+        "type": "String"
+      }
+    }
+  },
+  "manualVerifyCustomerScreen": "Manual Verify (Customer Screen Checked) [F9]",
+  "auditPendingDelayedSlip": "Audit Pending / Delayed Slip",
+  "auditPendingHint": "Sell now; the payment is flagged for the owner to check later.",
+  "customerTrxIdOrLast4": "Customer TrxID / Last 4 Digits",
+  "@allSalesSynced": {
+    "description": "Pill label when all sales are synced"
+  },
+  "mobileScannerAddress": "Mobile Scanner: {address}",
+  "@mobileScannerAddress": {
+    "description": "LAN companion scanner running address",
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    }
+  },
+  "mobileScannerStandby": "Mobile Scanner: Standby",
+  "@mobileScannerStandby": {
+    "description": "LAN companion scanner standby status"
+  },
+  "posSalesCashIn": "POS Sales Cash-In:",
+  "@posSalesCashIn": {
+    "description": "Shift reconciliation sales cash in label"
+  },
+  "expensesPayouts": "Expenses & Payouts:",
+  "@expensesPayouts": {
+    "description": "Shift reconciliation expenses payout label"
+  },
+  "expectedCashInDrawer": "Expected Cash in Drawer:",
+  "@expectedCashInDrawer": {
+    "description": "Shift reconciliation expected cash label"
+  },
+  "openingCashBalanceColon": "Opening Cash Balance:",
+  "@openingCashBalanceColon": {
+    "description": "Shift reconciliation opening cash label"
+  },
+  "drawerShiftOpenedSuccess": "Cash drawer shift opened successfully.",
+  "@drawerShiftOpenedSuccess": {
+    "description": "Snackbar message when drawer shift opened"
+  },
+  "drawerShiftClosedSuccess": "Cash drawer shift closed and reconciled successfully.",
+  "@drawerShiftClosedSuccess": {
+    "description": "Snackbar message when drawer shift closed"
+  },
+  "drawerVarianceColon": "Drawer Variance:",
+  "@drawerVarianceColon": {
+    "description": "Drawer variance label"
+  },
+  "varianceBalanced": "৳0 (Balanced)",
+  "@varianceBalanced": {
+    "description": "Variance indicator when drawer is perfectly balanced"
+  },
+  "varianceExcess": "+৳{amount} (Excess)",
+  "@varianceExcess": {
+    "description": "Variance indicator when drawer has excess cash",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "varianceShortage": "-৳{amount} (Shortage)",
+  "@varianceShortage": {
+    "description": "Variance indicator when drawer has shortage",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@clear": {
+    "description": "Clear button label"
+  },
+  "none": "None",
+  "@none": {
+    "description": "None chip label"
+  },
+  "syncResultSuccess": "Sync complete: {synced} synced successfully ({duplicates} duplicates ignored)",
+  "@syncResultSuccess": {
+    "description": "Sync result notification on success",
+    "placeholders": {
+      "synced": {
+        "type": "String"
+      },
+      "duplicates": {
+        "type": "String"
+      }
+    }
+  },
+  "syncResultFailed": "Sync result: {synced} synced, {failed} failed ({message})",
+  "@syncResultFailed": {
+    "description": "Sync result notification on failure",
+    "placeholders": {
+      "synced": {
+        "type": "String"
+      },
+      "failed": {
+        "type": "String"
+      },
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "synced": "Synced",
+  "@synced": {
+    "description": "Synced status or count label"
+  },
+  "barcode": "Barcode",
+  "@barcode": {
+    "description": "Barcode label"
+  },
+  "categoriesUpper": "CATEGORIES",
+  "@categoriesUpper": {
+    "description": "Batch A translation key for categoriesUpper"
+  },
+  "allCategories": "All Categories",
+  "@allCategories": {
+    "description": "Batch A translation key for allCategories"
+  },
+  "selectAll": "Select All",
+  "@selectAll": {
+    "description": "Batch A translation key for selectAll"
+  },
+  "deselectAll": "Deselect All",
+  "@deselectAll": {
+    "description": "Batch A translation key for deselectAll"
+  },
+  "clearSelection": "Clear Selection",
+  "@clearSelection": {
+    "description": "Batch A translation key for clearSelection"
+  },
+  "addRootCategory": "Add Root Category",
+  "@addRootCategory": {
+    "description": "Batch A translation key for addRootCategory"
+  },
+  "addSubcategory": "Add Subcategory",
+  "@addSubcategory": {
+    "description": "Batch A translation key for addSubcategory"
+  },
+  "renameCategory": "Rename Category",
+  "@renameCategory": {
+    "description": "Batch A translation key for renameCategory"
+  },
+  "moveCategory": "Move Category",
+  "@moveCategory": {
+    "description": "Batch A translation key for moveCategory"
+  },
+  "safeDeleteEllipsis": "Safe Delete...",
+  "@safeDeleteEllipsis": {
+    "description": "Batch A translation key for safeDeleteEllipsis"
+  },
+  "addNewProduct": "Add New Product",
+  "@addNewProduct": {
+    "description": "Batch A translation key for addNewProduct"
+  },
+  "templateFamily": "Template / Family",
+  "@templateFamily": {
+    "description": "Batch A translation key for templateFamily"
+  },
+  "pendingIntake": "Pending Intake",
+  "@pendingIntake": {
+    "description": "Batch A translation key for pendingIntake"
+  },
+  "bulkMove": "Bulk Move",
+  "@bulkMove": {
+    "description": "Batch A translation key for bulkMove"
+  },
+  "bulkDeactivate": "Bulk Deactivate",
+  "@bulkDeactivate": {
+    "description": "Batch A translation key for bulkDeactivate"
+  },
+  "bulkActivate": "Bulk Activate",
+  "@bulkActivate": {
+    "description": "Batch A translation key for bulkActivate"
+  },
+  "bulkDelete": "Bulk Delete",
+  "@bulkDelete": {
+    "description": "Batch A translation key for bulkDelete"
+  },
+  "balances": "Balances",
+  "@balances": {
+    "description": "Batch A translation key for balances"
+  },
+  "ledgerHistory": "Ledger History",
+  "@ledgerHistory": {
+    "description": "Batch A translation key for ledgerHistory"
+  },
+  "adjustReplenishStock": "Adjust / Replenish Stock",
+  "@adjustReplenishStock": {
+    "description": "Batch A translation key for adjustReplenishStock"
+  },
+  "barcodeStudioTitle": "Printable Barcode Label Studio",
+  "@barcodeStudioTitle": {
+    "description": "Batch A translation key for barcodeStudioTitle"
+  },
+  "barcodeStudioSubtitle": "Generate unique barcodes for inventory and print via Thermal Label Printer (50x30mm) or A4 Print Sheets (3x8 grid).",
+  "@barcodeStudioSubtitle": {
+    "description": "Batch A translation key for barcodeStudioSubtitle"
+  },
+  "thermalLabelPreviewTitle": "50mm x 30mm THERMAL LABEL PREVIEW",
+  "@thermalLabelPreviewTitle": {
+    "description": "Batch A translation key for thermalLabelPreviewTitle"
+  },
+  "printCopiesColon": "Print Copies:",
+  "@printCopiesColon": {
+    "description": "Batch A translation key for printCopiesColon"
+  },
+  "printStickersThermal": "Print Stickers (Thermal)",
+  "@printStickersThermal": {
+    "description": "Batch A translation key for printStickersThermal"
+  },
+  "generateA4Sheet": "Generate A4 Sheet",
+  "@generateA4Sheet": {
+    "description": "Batch A translation key for generateA4Sheet"
+  },
+  "generateA4Grid": "Generate A4 Print Sheet (3×8 Grid)",
+  "@generateA4Grid": {
+    "description": "Batch A translation key for generateA4Grid"
+  },
+  "missingBarcodesOnly": "Missing Barcodes Only",
+  "@missingBarcodesOnly": {
+    "description": "Batch A translation key for missingBarcodesOnly"
+  },
+  "toggleAll": "Toggle All",
+  "@toggleAll": {
+    "description": "Batch A translation key for toggleAll"
+  },
+  "batchLabelSelection": "BATCH LABEL SELECTION",
+  "@batchLabelSelection": {
+    "description": "Batch A translation key for batchLabelSelection"
+  },
+  "manualSkuBarcodeAssignment": "MANUAL SKU / BARCODE ASSIGNMENT",
+  "@manualSkuBarcodeAssignment": {
+    "description": "Batch A translation key for manualSkuBarcodeAssignment"
+  },
+  "targetItem": "Target Item",
+  "@targetItem": {
+    "description": "Batch A translation key for targetItem"
+  },
+  "barcodeString": "Barcode String",
+  "@barcodeString": {
+    "description": "Batch A translation key for barcodeString"
+  },
+  "update": "Update",
+  "@update": {
+    "description": "Batch A translation key for update"
+  },
+  "saveAndAddSimilar": "SAVE AND ADD SIMILAR PRODUCT",
+  "@saveAndAddSimilar": {
+    "description": "Batch A translation key for saveAndAddSimilar"
+  },
+  "saveProduct": "SAVE PRODUCT",
+  "@saveProduct": {
+    "description": "Batch A translation key for saveProduct"
+  },
+  "normalDelete": "Normal Delete (Safe Deactivate)",
+  "@normalDelete": {
+    "description": "Batch A translation key for normalDelete"
+  },
+  "masterPermanentPurge": "Master Permanent Purge...",
+  "@masterPermanentPurge": {
+    "description": "Batch A translation key for masterPermanentPurge"
+  },
+  "generatePrintableBarcode": "Generate Printable Barcode",
+  "@generatePrintableBarcode": {
+    "description": "Batch A translation key for generatePrintableBarcode"
+  },
+  "productNameHint": "Product Name * (e.g. Casual Pant, Embroidered Kurti)",
+  "@productNameHint": {
+    "description": "Batch A translation key for productNameHint"
+  },
+  "categoryGroup": "Category / Group",
+  "@categoryGroup": {
+    "description": "Batch A translation key for categoryGroup"
+  },
+  "categoryTypeRequired": "Category / Type *",
+  "@categoryTypeRequired": {
+    "description": "Batch A translation key for categoryTypeRequired"
+  },
+  "categoryItemGroupRequired": "Category / Item Group *",
+  "@categoryItemGroupRequired": {
+    "description": "Batch A translation key for categoryItemGroupRequired"
+  },
+  "noProfileAssigned": "No profile assigned",
+  "@noProfileAssigned": {
+    "description": "Batch A translation key for noProfileAssigned"
+  },
+  "configure": "Configure",
+  "@configure": {
+    "description": "Batch A translation key for configure"
+  },
+  "configureProfileEllipsis": "⚙ Configure profile...",
+  "@configureProfileEllipsis": {
+    "description": "Batch A translation key for configureProfileEllipsis"
+  },
+  "itemCodeSkuAuto": "Item Code / SKU (Auto-generated if empty)",
+  "@itemCodeSkuAuto": {
+    "description": "Batch A translation key for itemCodeSkuAuto"
+  },
+  "barcodeAuto": "Barcode (Auto-generated if empty or scan tag)",
+  "@barcodeAuto": {
+    "description": "Batch A translation key for barcodeAuto"
+  },
+  "descriptionNotesOptional": "Description / Fabric Care Notes (Optional)",
+  "@descriptionNotesOptional": {
+    "description": "Batch A translation key for descriptionNotesOptional"
+  },
+  "isGroupNode": "Is Group Node?",
+  "@isGroupNode": {
+    "description": "Batch A translation key for isGroupNode"
+  },
+  "canHoldSubcategories": "Can hold subcategories inside",
+  "@canHoldSubcategories": {
+    "description": "Batch A translation key for canHoldSubcategories"
+  },
+  "createCategory": "Create Category",
+  "@createCategory": {
+    "description": "Batch A translation key for createCategory"
+  },
+  "createCategoryUpper": "CREATE CATEGORY",
+  "@createCategoryUpper": {
+    "description": "Batch A translation key for createCategoryUpper"
+  },
+  "categoryNameRequired": "Category Name *",
+  "@categoryNameRequired": {
+    "description": "Batch A translation key for categoryNameRequired"
+  },
+  "parentCategory": "Parent Category",
+  "@parentCategory": {
+    "description": "Batch A translation key for parentCategory"
+  },
+  "newCategoryNameRequired": "New Category Name *",
+  "@newCategoryNameRequired": {
+    "description": "Batch A translation key for newCategoryNameRequired"
+  },
+  "renameCategoryUpper": "RENAME CATEGORY",
+  "@renameCategoryUpper": {
+    "description": "Batch A translation key for renameCategoryUpper"
+  },
+  "newParentCategory": "New Parent Category",
+  "@newParentCategory": {
+    "description": "Batch A translation key for newParentCategory"
+  },
+  "moveCategoryUpper": "MOVE CATEGORY",
+  "@moveCategoryUpper": {
+    "description": "Batch A translation key for moveCategoryUpper"
+  },
+  "reassignProductsTo": "Reassign Products To",
+  "@reassignProductsTo": {
+    "description": "Batch A translation key for reassignProductsTo"
+  },
+  "reassignAndDelete": "REASSIGN & DELETE",
+  "@reassignAndDelete": {
+    "description": "Batch A translation key for reassignAndDelete"
+  },
+  "restockInward": "+ Restock / Inward",
+  "@restockInward": {
+    "description": "Batch A translation key for restockInward"
+  },
+  "writeOffOutward": "- Write-off / Outward",
+  "@writeOffOutward": {
+    "description": "Batch A translation key for writeOffOutward"
+  },
+  "productSkuRequired": "Product / Item SKU *",
+  "@productSkuRequired": {
+    "description": "Batch A translation key for productSkuRequired"
+  },
+  "warehouseRequired": "Warehouse *",
+  "@warehouseRequired": {
+    "description": "Batch A translation key for warehouseRequired"
+  },
+  "quantityRequired": "Quantity *",
+  "@quantityRequired": {
+    "description": "Batch A translation key for quantityRequired"
+  },
+  "stockRemarksHint": "Remarks / Reason (e.g. Audit restock, damaged silk)",
+  "@stockRemarksHint": {
+    "description": "Batch A translation key for stockRemarksHint"
+  },
+  "submitStockEntry": "SUBMIT STOCK ENTRY",
+  "@submitStockEntry": {
+    "description": "Batch A translation key for submitStockEntry"
+  },
+  "sizesCommaSeparated": "Sizes (comma-separated, e.g. 36, 37, 38, 39, 40)",
+  "@sizesCommaSeparated": {
+    "description": "Batch A translation key for sizesCommaSeparated"
+  },
+  "newProfileNameHint": "New Profile Name (e.g. Footwear, Belts)",
+  "@newProfileNameHint": {
+    "description": "Batch A translation key for newProfileNameHint"
+  },
+  "sizesInThisProfile": "Sizes in this profile:",
+  "@sizesInThisProfile": {
+    "description": "Batch A translation key for sizesInThisProfile"
+  },
+  "selectSizeProfile": "Select Size Profile",
+  "@selectSizeProfile": {
+    "description": "Batch A translation key for selectSizeProfile"
+  },
+  "existingProfile": "Existing Profile",
+  "@existingProfile": {
+    "description": "Batch A translation key for existingProfile"
+  },
+  "createNewPlus": "+ Create New",
+  "@createNewPlus": {
+    "description": "Batch A translation key for createNewPlus"
+  },
+  "saveAndAssign": "SAVE & ASSIGN",
+  "@saveAndAssign": {
+    "description": "Batch A translation key for saveAndAssign"
+  },
+  "sizeProfileDesc": "Select which size profile should apply when adding products or creating variants in this category.",
+  "@sizeProfileDesc": {
+    "description": "Batch A translation key for sizeProfileDesc"
+  },
+  "outputMode": "Output Mode:",
+  "@outputMode": {
+    "description": "Batch A translation key for outputMode"
+  },
+  "selectItemToViewSpecs": "Select an item to view specifications.",
+  "@selectItemToViewSpecs": {
+    "description": "Batch A translation key for selectItemToViewSpecs"
+  },
+  "selectProductLabelPreview": "Select a product to view the label preview.",
+  "@selectProductLabelPreview": {
+    "description": "Batch A translation key for selectProductLabelPreview"
+  },
+  "noStockBalancesFound": "No stock balances found.",
+  "@noStockBalancesFound": {
+    "description": "Batch A translation key for noStockBalancesFound"
+  },
+  "noLedgerEntries": "No ledger entries recorded.",
+  "@noLedgerEntries": {
+    "description": "Batch A translation key for noLedgerEntries"
+  },
+  "noWarehouseStockLedger": "No warehouse stock ledger found.",
+  "@noWarehouseStockLedger": {
+    "description": "Batch A translation key for noWarehouseStockLedger"
+  },
+  "stockDistributionByWarehouse": "Stock Distribution by Warehouse",
+  "@stockDistributionByWarehouse": {
+    "description": "Batch A translation key for stockDistributionByWarehouse"
+  },
+  "purchasedStockAwaitingDetails": "Purchased Stock Awaiting Details",
+  "@purchasedStockAwaitingDetails": {
+    "description": "Batch A translation key for purchasedStockAwaitingDetails"
+  },
+  "allocateSpecsSubtitle": "Allocate specifications (sizes, colours) to generate sellable POS inventory",
+  "@allocateSpecsSubtitle": {
+    "description": "Batch A translation key for allocateSpecsSubtitle"
+  },
+  "allStockAllocated": "All purchased stock is fully allocated and specified!",
+  "@allStockAllocated": {
+    "description": "Batch A translation key for allStockAllocated"
+  },
+  "completeDetailsAllocate": "Complete Details & Allocate Variants",
+  "@completeDetailsAllocate": {
+    "description": "Batch A translation key for completeDetailsAllocate"
+  },
+  "allocateVariants": "Allocate Variants",
+  "@allocateVariants": {
+    "description": "Batch A translation key for allocateVariants"
+  },
+  "confirmAllocation": "CONFIRM ALLOCATION",
+  "@confirmAllocation": {
+    "description": "Batch A translation key for confirmAllocation"
+  },
+  "addVariant": "Add Variant",
+  "@addVariant": {
+    "description": "Batch A translation key for addVariant"
+  },
+  "variantBreakdown": "Variant Breakdown (Size, Colour, Quantity, Price)",
+  "@variantBreakdown": {
+    "description": "Batch A translation key for variantBreakdown"
+  },
+  "previewCombinations": "PREVIEW COMBINATIONS",
+  "@previewCombinations": {
+    "description": "Batch A translation key for previewCombinations"
+  },
+  "backToConfig": "BACK TO CONFIG",
+  "@backToConfig": {
+    "description": "Batch A translation key for backToConfig"
+  },
+  "selectAttributesVariantFamily": "Select Attributes to Generate Variant Family:",
+  "@selectAttributesVariantFamily": {
+    "description": "Batch A translation key for selectAttributesVariantFamily"
+  },
+  "chooseAttributesSubtitle": "Choose size, color and quality values. Unchecked attributes will not be added to variants.",
+  "@chooseAttributesSubtitle": {
+    "description": "Batch A translation key for chooseAttributesSubtitle"
+  },
+  "createProductTemplateTitle": "Create Product Template & Variant Family",
+  "@createProductTemplateTitle": {
+    "description": "Batch A translation key for createProductTemplateTitle"
+  },
+  "templateNameHint": "Template Name * (e.g. Casual Pant, Embroidered Kurti)",
+  "@templateNameHint": {
+    "description": "Batch A translation key for templateNameHint"
+  },
+  "skuPrefixAuto": "SKU Prefix (Auto-generated)",
+  "@skuPrefixAuto": {
+    "description": "Batch A translation key for skuPrefixAuto"
+  },
+  "brandManufacturer": "Brand / Manufacturer",
+  "@brandManufacturer": {
+    "description": "Batch A translation key for brandManufacturer"
+  },
+  "defaultBuyingPrice": "Default Buying / Cost Price (৳)",
+  "@defaultBuyingPrice": {
+    "description": "Batch A translation key for defaultBuyingPrice"
+  },
+  "defaultSellingPrice": "Default Selling Price (৳)",
+  "@defaultSellingPrice": {
+    "description": "Batch A translation key for defaultSellingPrice"
+  },
+  "buyingPriceCost": "Buying Price (৳) (Cost)",
+  "@buyingPriceCost": {
+    "description": "Batch A translation key for buyingPriceCost"
+  },
+  "sellingPriceRetail": "Selling Price (৳) * (Retail MRP)",
+  "@sellingPriceRetail": {
+    "description": "Batch A translation key for sellingPriceRetail"
+  },
+  "sellingPriceRequired": "Selling Price (৳) *",
+  "@sellingPriceRequired": {
+    "description": "Batch A translation key for sellingPriceRequired"
+  },
+  "valuationRate": "Valuation Rate (৳)",
+  "@valuationRate": {
+    "description": "Batch A translation key for valuationRate"
+  },
+  "stockAwaitingDetails": "Stock Awaiting Specification Details",
+  "@stockAwaitingDetails": {
+    "description": "Batch A translation key for stockAwaitingDetails"
+  },
+  "safeDelete": "SAFE DELETE",
+  "@safeDelete": {
+    "description": "Batch A translation key for safeDelete"
+  },
+  "masterPurge": "MASTER PURGE",
+  "@masterPurge": {
+    "description": "Batch A translation key for masterPurge"
+  },
+  "addFirstProduct": "Add First Product",
+  "@addFirstProduct": {
+    "description": "Batch A translation key for addFirstProduct"
+  },
+  "searchSkuNameBarcode": "Search SKU, name, barcode...",
+  "@searchSkuNameBarcode": {
+    "description": "Batch A translation key for searchSkuNameBarcode"
+  },
+  "searchItemOrCode": "Search item or code...",
+  "@searchItemOrCode": {
+    "description": "Batch A translation key for searchItemOrCode"
+  },
+  "masterLocked": "Master: Locked",
+  "@masterLocked": {
+    "description": "Batch A translation key for masterLocked"
+  },
+  "recordPurchase": "Record Purchase",
+  "@recordPurchase": {
+    "description": "Batch A translation key for recordPurchase"
+  },
+  "recordPurchaseInvoice": "Record Purchase Invoice",
+  "@recordPurchaseInvoice": {
+    "description": "Batch A translation key for recordPurchaseInvoice"
+  },
+  "recordPurchasesSubtitle": "Record wholesale clothing purchases & market expenses",
+  "@recordPurchasesSubtitle": {
+    "description": "Batch A translation key for recordPurchasesSubtitle"
+  },
+  "shopVendorSource": "Shop / Vendor / Market Source *",
+  "@shopVendorSource": {
+    "description": "Batch A translation key for shopVendorSource"
+  },
+  "memoBillNo": "Memo / Bill No",
+  "@memoBillNo": {
+    "description": "Batch A translation key for memoBillNo"
+  },
+  "purchaseDate": "Purchase Date",
+  "@purchaseDate": {
+    "description": "Batch A translation key for purchaseDate"
+  },
+  "purchasedProductLines": "Purchased Product Lines",
+  "@purchasedProductLines": {
+    "description": "Batch A translation key for purchasedProductLines"
+  },
+  "addItem": "Add Item",
+  "@addItem": {
+    "description": "Batch A translation key for addItem"
+  },
+  "productNameDescRequired": "Product Name / Description *",
+  "@productNameDescRequired": {
+    "description": "Batch A translation key for productNameDescRequired"
+  },
+  "rateBdt": "Rate (৳)",
+  "@rateBdt": {
+    "description": "Batch A translation key for rateBdt"
+  },
+  "additionalMarketExpenses": "Additional Market Expenses (Rickshaw / Van / Coolie)",
+  "@additionalMarketExpenses": {
+    "description": "Batch A translation key for additionalMarketExpenses"
+  },
+  "addExpense": "Add Expense",
+  "@addExpense": {
+    "description": "Batch A translation key for addExpense"
+  },
+  "noAdditionalExpenses": "No additional transport or packaging expenses added.",
+  "@noAdditionalExpenses": {
+    "description": "Batch A translation key for noAdditionalExpenses"
+  },
+  "expenseDescHint": "Expense Description (e.g. Rickshaw fare)",
+  "@expenseDescHint": {
+    "description": "Batch A translation key for expenseDescHint"
+  },
+  "amountBdt": "Amount (৳)",
+  "@amountBdt": {
+    "description": "Batch A translation key for amountBdt"
+  },
+  "paidInFullCash": "Paid in Full (Cash)",
+  "@paidInFullCash": {
+    "description": "Batch A translation key for paidInFullCash"
+  },
+  "partialPayment": "Partial Payment",
+  "@partialPayment": {
+    "description": "Batch A translation key for partialPayment"
+  },
+  "unpaidPayableLater": "Unpaid (Payable Later)",
+  "@unpaidPayableLater": {
+    "description": "Batch A translation key for unpaidPayableLater"
+  },
+  "amountPaidBdt": "Amount Paid (৳)",
+  "@amountPaidBdt": {
+    "description": "Batch A translation key for amountPaidBdt"
+  },
+  "memoNotesRemarks": "Memo Notes / Remarks (Optional)",
+  "@memoNotesRemarks": {
+    "description": "Batch A translation key for memoNotesRemarks"
+  },
+  "submitInvoice": "SUBMIT INVOICE",
+  "@submitInvoice": {
+    "description": "Batch A translation key for submitInvoice"
+  },
+  "purchaseReturn": "Purchase Return",
+  "@purchaseReturn": {
+    "description": "Batch A translation key for purchaseReturn"
+  },
+  "supplierExchange": "Supplier Exchange",
+  "@supplierExchange": {
+    "description": "Batch A translation key for supplierExchange"
+  },
+  "executeExchange": "EXECUTE EXCHANGE",
+  "@executeExchange": {
+    "description": "Batch A translation key for executeExchange"
+  },
+  "addSupplier": "Add Supplier",
+  "@addSupplier": {
+    "description": "Batch A translation key for addSupplier"
+  },
+  "editNotebook": "Edit Notebook",
+  "@editNotebook": {
+    "description": "Batch A translation key for editNotebook"
+  },
+  "deleteArchiveSupplier": "Delete / Archive Supplier",
+  "@deleteArchiveSupplier": {
+    "description": "Batch A translation key for deleteArchiveSupplier"
+  },
+  "deleteArchive": "DELETE / ARCHIVE",
+  "@deleteArchive": {
+    "description": "Batch A translation key for deleteArchive"
+  },
+  "procuredLineItems": "Procured Line Items",
+  "@procuredLineItems": {
+    "description": "Batch A translation key for procuredLineItems"
+  },
+  "returnItems": "Return Items",
+  "@returnItems": {
+    "description": "Batch A translation key for returnItems"
+  },
+  "exchangeItems": "Exchange Items",
+  "@exchangeItems": {
+    "description": "Batch A translation key for exchangeItems"
+  },
+  "recentPurchaseInvoices": "Recent Purchase Invoices",
+  "@recentPurchaseInvoices": {
+    "description": "Batch A translation key for recentPurchaseInvoices"
+  },
+  "noRecentInvoices": "No recent invoices found.",
+  "@noRecentInvoices": {
+    "description": "Batch A translation key for noRecentInvoices"
+  },
+  "businessIdentity": "BUSINESS IDENTITY",
+  "@businessIdentity": {
+    "description": "Batch A translation key for businessIdentity"
+  },
+  "shopDisplayName": "Shop / Business Display Name",
+  "@shopDisplayName": {
+    "description": "Batch A translation key for shopDisplayName"
+  },
+  "supplierGroupHint": "Supplier Group (e.g. Local, Distributor)",
+  "@supplierGroupHint": {
+    "description": "Batch A translation key for supplierGroupHint"
+  },
+  "supplierTypeHint": "Supplier Type (Company / Individual)",
+  "@supplierTypeHint": {
+    "description": "Batch A translation key for supplierTypeHint"
+  },
+  "contactInformation": "CONTACT INFORMATION",
+  "@contactInformation": {
+    "description": "Batch A translation key for contactInformation"
+  },
+  "contactPersonName": "Contact Person / Manager Name",
+  "@contactPersonName": {
+    "description": "Batch A translation key for contactPersonName"
+  },
+  "primaryMobileNumber": "Primary Mobile Number",
+  "@primaryMobileNumber": {
+    "description": "Batch A translation key for primaryMobileNumber"
+  },
+  "whatsAppNumber": "WhatsApp Number",
+  "@whatsAppNumber": {
+    "description": "Batch A translation key for whatsAppNumber"
+  },
+  "alternativePhone": "Alternative Phone / Landline",
+  "@alternativePhone": {
+    "description": "Batch A translation key for alternativePhone"
+  },
+  "emailAddress": "Email Address",
+  "@emailAddress": {
+    "description": "Batch A translation key for emailAddress"
+  },
+  "locationAndAddress": "LOCATION & ADDRESS",
+  "@locationAndAddress": {
+    "description": "Batch A translation key for locationAndAddress"
+  },
+  "fullAddress": "Full Shop / Warehouse Address",
+  "@fullAddress": {
+    "description": "Batch A translation key for fullAddress"
+  },
+  "marketArea": "Market / Area (e.g. Islampur)",
+  "@marketArea": {
+    "description": "Batch A translation key for marketArea"
+  },
+  "cityThana": "City / Thana (e.g. Kotwali)",
+  "@cityThana": {
+    "description": "Batch A translation key for cityThana"
+  },
+  "district": "District (e.g. Dhaka)",
+  "@district": {
+    "description": "Batch A translation key for district"
+  },
+  "postalCode": "Postal Code",
+  "@postalCode": {
+    "description": "Batch A translation key for postalCode"
+  },
+  "commercialTermsTitle": "COMMERCIAL TERMS & NOTEBOOK REMARKS",
+  "@commercialTermsTitle": {
+    "description": "Batch A translation key for commercialTermsTitle"
+  },
+  "paymentCreditTerms": "Payment / Credit Terms (e.g. Cash, Net 15, Halkhata)",
+  "@paymentCreditTerms": {
+    "description": "Batch A translation key for paymentCreditTerms"
+  },
+  "notebookDiaryNotes": "Notebook Diary Notes & Remarks",
+  "@notebookDiaryNotes": {
+    "description": "Batch A translation key for notebookDiaryNotes"
+  },
+  "notebookSearchHint": "Search notebook (name, phone, WhatsApp, contact, notes)...",
+  "@notebookSearchHint": {
+    "description": "Batch A translation key for notebookSearchHint"
+  },
+  "selectSupplierPrompt": "Select a supplier to view details and history.",
+  "@selectSupplierPrompt": {
+    "description": "Batch A translation key for selectSupplierPrompt"
+  },
+  "selectInvoicePrompt": "Select an invoice to inspect line items.",
+  "@selectInvoicePrompt": {
+    "description": "Batch A translation key for selectInvoicePrompt"
+  },
+  "settled": "Settled",
+  "@settled": {
+    "description": "Batch A translation key for settled"
+  },
+  "archived": "Archived",
+  "@archived": {
+    "description": "Batch A translation key for archived"
+  },
+  "pendingDetails": "Pending Details",
+  "@pendingDetails": {
+    "description": "Batch A translation key for pendingDetails"
+  },
+  "deleteSupplier": "Delete Supplier",
+  "@deleteSupplier": {
+    "description": "Batch A translation key for deleteSupplier"
+  },
+  "targetCategory": "Target Category",
+  "@targetCategory": {
+    "description": "Batch A translation key for targetCategory"
+  },
+  "selectDestinationCategory": "Select destination item group / category:",
+  "@selectDestinationCategory": {
+    "description": "Batch A translation key for selectDestinationCategory"
+  },
+  "confirmDelete": "CONFIRM DELETE",
+  "@confirmDelete": {
+    "description": "Batch A translation key for confirmDelete"
+  },
+  "itemNameRequired": "Item Name *",
+  "@itemNameRequired": {
+    "description": "Batch A translation key for itemNameRequired"
+  },
+  "barcodeSku": "Barcode SKU",
+  "@barcodeSku": {
+    "description": "Batch A translation key for barcodeSku"
+  },
+  "descriptionOptional": "Description (Optional)",
+  "@descriptionOptional": {
+    "description": "Batch A translation key for descriptionOptional"
+  },
+  "chooseNewParentNode": "Choose new parent node in hierarchy:",
+  "@chooseNewParentNode": {
+    "description": "Batch A translation key for chooseNewParentNode"
+  },
+  "reassignCategoryPrompt": "Select a destination category to safely reassign all existing products and child categories before deletion:",
+  "@reassignCategoryPrompt": {
+    "description": "Batch A translation key for reassignCategoryPrompt"
+  },
+  "noOtherCategoryAvailable": "No other category available for reassignment.",
+  "@noOtherCategoryAvailable": {
+    "description": "Batch A translation key for noOtherCategoryAvailable"
+  },
+  "noSizeProfileAssigned": "No size profile assigned for category.",
+  "@noSizeProfileAssigned": {
+    "description": "Batch A translation key for noSizeProfileAssigned"
+  },
+  "configureNow": "Configure now",
+  "@configureNow": {
+    "description": "Batch A translation key for configureNow"
+  },
+  "addSize": "Add Size",
+  "@addSize": {
+    "description": "Batch A translation key for addSize"
+  },
+  "productNameGarmentFamilyRequired": "Product Name / Garment Family *",
+  "@productNameGarmentFamilyRequired": {
+    "description": "Batch A translation key for productNameGarmentFamilyRequired"
+  },
+  "noSalesInvoicesFound": "No Sales Invoices found.",
+  "@noSalesInvoicesFound": {
+    "description": "Batch B translation key for noSalesInvoicesFound"
+  },
+  "deleteHistoricalSale": "Delete Historical Sale",
+  "@deleteHistoricalSale": {
+    "description": "Batch B translation key for deleteHistoricalSale"
+  },
+  "deleteRecord": "DELETE RECORD",
+  "@deleteRecord": {
+    "description": "Batch B translation key for deleteRecord"
+  },
+  "noCalendarData": "No calendar data available.",
+  "@noCalendarData": {
+    "description": "Batch B translation key for noCalendarData"
+  },
+  "previousMonth": "Previous Month",
+  "@previousMonth": {
+    "description": "Batch B translation key for previousMonth"
+  },
+  "nextMonth": "Next Month",
+  "@nextMonth": {
+    "description": "Batch B translation key for nextMonth"
+  },
+  "today": "Today",
+  "@today": {
+    "description": "Batch B translation key for today"
+  },
+  "selectDateCalendarPrompt": "Select a date on the calendar to inspect sales",
+  "@selectDateCalendarPrompt": {
+    "description": "Batch B translation key for selectDateCalendarPrompt"
+  },
+  "totalDaySales": "Total Day Sales",
+  "@totalDaySales": {
+    "description": "Batch B translation key for totalDaySales"
+  },
+  "livePosInvoices": "Live POS Invoices",
+  "@livePosInvoices": {
+    "description": "Batch B translation key for livePosInvoices"
+  },
+  "filterInvoicesDate": "Filter Invoices Table for this Date",
+  "@filterInvoicesDate": {
+    "description": "Batch B translation key for filterInvoicesDate"
+  },
+  "noLivePosInvoicesDate": "No live POS invoices on this date.",
+  "@noLivePosInvoicesDate": {
+    "description": "Batch B translation key for noLivePosInvoicesDate"
+  },
+  "halkhataEntry": "Halkhata Entry",
+  "@halkhataEntry": {
+    "description": "Batch B translation key for halkhataEntry"
+  },
+  "cashSalesColon": "Cash Sales:",
+  "@cashSalesColon": {
+    "description": "Batch B translation key for cashSalesColon"
+  },
+  "creditDueColon": "Credit / Due (বাকি):",
+  "@creditDueColon": {
+    "description": "Batch B translation key for creditDueColon"
+  },
+  "notesColon": "Notes:",
+  "@notesColon": {
+    "description": "Batch B translation key for notesColon"
+  },
+  "deleteHistoricalRecord": "Delete Historical Record",
+  "@deleteHistoricalRecord": {
+    "description": "Batch B translation key for deleteHistoricalRecord"
+  },
+  "noHistoricalRecordDate": "No historical Halkhata record for this date.",
+  "@noHistoricalRecordDate": {
+    "description": "Batch B translation key for noHistoricalRecordDate"
+  },
+  "importOrAddHistorical": "Import or Add Historical Sale",
+  "@importOrAddHistorical": {
+    "description": "Batch B translation key for importOrAddHistorical"
+  },
+  "noImportedHalkhata": "No imported historical Halkhata records found.",
+  "@noImportedHalkhata": {
+    "description": "Batch B translation key for noImportedHalkhata"
+  },
+  "importSalesNow": "Import Sales Now",
+  "@importSalesNow": {
+    "description": "Batch B translation key for importSalesNow"
+  },
+  "importHistoricalSpreadsheet": "Import Historical Sales (Halkhata Spreadsheet)",
+  "@importHistoricalSpreadsheet": {
+    "description": "Batch B translation key for importHistoricalSpreadsheet"
+  },
+  "importCsvHelp": "Supports CSV text with English or Bengali headers (তারিখ, মোট, নগদ, বাকি)",
+  "@importCsvHelp": {
+    "description": "Batch B translation key for importCsvHelp"
+  },
+  "backToEditInput": "Back to Edit Input",
+  "@backToEditInput": {
+    "description": "Batch B translation key for backToEditInput"
+  },
+  "insertSampleTemplate": "Insert Sample Template",
+  "@insertSampleTemplate": {
+    "description": "Batch B translation key for insertSampleTemplate"
+  },
+  "pasteCsvText": "Paste CSV Text",
+  "@pasteCsvText": {
+    "description": "Batch B translation key for pasteCsvText"
+  },
+  "googleSheetsLink": "Google Sheets Link",
+  "@googleSheetsLink": {
+    "description": "Batch B translation key for googleSheetsLink"
+  },
+  "pasteCsvPrompt": "Paste Halkhata CSV text below (Standard columns: Date, Total Sales, Cash Sales, Credit Sales, Notes):",
+  "@pasteCsvPrompt": {
+    "description": "Batch B translation key for pasteCsvPrompt"
+  },
+  "validateAndPreview": "Validate & Preview",
+  "@validateAndPreview": {
+    "description": "Batch B translation key for validateAndPreview"
+  },
+  "validRows": "Valid Rows",
+  "@validRows": {
+    "description": "Batch B translation key for validRows"
+  },
+  "skipDuplicatesRecommended": "Skip duplicates (Recommended)",
+  "@skipDuplicatesRecommended": {
+    "description": "Batch B translation key for skipDuplicatesRecommended"
+  },
+  "grossRevenue": "GROSS REVENUE",
+  "@grossRevenue": {
+    "description": "Batch B translation key for grossRevenue"
+  },
+  "creditHalkhata": "Credit / Halkhata",
+  "@creditHalkhata": {
+    "description": "Batch B translation key for creditHalkhata"
+  },
+  "totalSalesColon": "Total Sales: ",
+  "@totalSalesColon": {
+    "description": "Batch B translation key for totalSalesColon"
+  },
+  "livePosColon": "Live POS: ",
+  "@livePosColon": {
+    "description": "Batch B translation key for livePosColon"
+  },
+  "historicalHalkhataColon": "Historical Halkhata: ",
+  "@historicalHalkhataColon": {
+    "description": "Batch B translation key for historicalHalkhataColon"
+  },
+  "allTypes": "All Types",
+  "@allTypes": {
+    "description": "Batch B translation key for allTypes"
+  },
+  "vipBadge": "★ VIP",
+  "@vipBadge": {
+    "description": "Batch B translation key for vipBadge"
+  },
+  "regular": "Regular",
+  "@regular": {
+    "description": "Batch B translation key for regular"
+  },
+  "newBadge": "New",
+  "@newBadge": {
+    "description": "Batch B translation key for newBadge"
+  },
+  "sortRecent": "Sort: Recent",
+  "@sortRecent": {
+    "description": "Batch B translation key for sortRecent"
+  },
+  "sortMostSpent": "Sort: Most Spent",
+  "@sortMostSpent": {
+    "description": "Batch B translation key for sortMostSpent"
+  },
+  "sortOutstandingDues": "Sort: Outstanding Dues",
+  "@sortOutstandingDues": {
+    "description": "Batch B translation key for sortOutstandingDues"
+  },
+  "sortLoyaltyPoints": "Sort: Loyalty Points",
+  "@sortLoyaltyPoints": {
+    "description": "Batch B translation key for sortLoyaltyPoints"
+  },
+  "searchCustomerHint": "Search by Customer Name, Mobile Number, or Email...",
+  "@searchCustomerHint": {
+    "description": "Batch B translation key for searchCustomerHint"
+  },
+  "noCustomersFound": "No customers found.",
+  "@noCustomersFound": {
+    "description": "Batch B translation key for noCustomersFound"
+  },
+  "selectCustomerPrompt": "Select a customer to view details",
+  "@selectCustomerPrompt": {
+    "description": "Batch B translation key for selectCustomerPrompt"
+  },
+  "adjustLoyaltyPointsTooltip": "Adjust Loyalty Points",
+  "@adjustLoyaltyPointsTooltip": {
+    "description": "Batch B translation key for adjustLoyaltyPointsTooltip"
+  },
+  "editProfileTooltip": "Edit Profile",
+  "@editProfileTooltip": {
+    "description": "Batch B translation key for editProfileTooltip"
+  },
+  "deleteCustomerTooltip": "Delete Customer",
+  "@deleteCustomerTooltip": {
+    "description": "Batch B translation key for deleteCustomerTooltip"
+  },
+  "tabOverview": "Overview",
+  "@tabOverview": {
+    "description": "Batch B translation key for tabOverview"
+  },
+  "tabReturns": "Returns",
+  "@tabReturns": {
+    "description": "Batch B translation key for tabReturns"
+  },
+  "tabLoyalty": "Loyalty",
+  "@tabLoyalty": {
+    "description": "Batch B translation key for tabLoyalty"
+  },
+  "tabHalkhataDues": "Halkhata / Dues",
+  "@tabHalkhataDues": {
+    "description": "Batch B translation key for tabHalkhataDues"
+  },
+  "tabPreferences": "Preferences",
+  "@tabPreferences": {
+    "description": "Batch B translation key for tabPreferences"
+  },
+  "customerNotes": "Customer Notes",
+  "@customerNotes": {
+    "description": "Batch B translation key for customerNotes"
+  },
+  "noPurchaseInvoicesCustomer": "No purchase invoices recorded.",
+  "@noPurchaseInvoicesCustomer": {
+    "description": "Batch B translation key for noPurchaseInvoicesCustomer"
+  },
+  "fullyPaid": "Fully Paid",
+  "@fullyPaid": {
+    "description": "Batch B translation key for fullyPaid"
+  },
+  "noReturnsRecorded": "No returns or exchanges recorded.",
+  "@noReturnsRecorded": {
+    "description": "Batch B translation key for noReturnsRecorded"
+  },
+  "adjustPoints": "Adjust Points",
+  "@adjustPoints": {
+    "description": "Batch B translation key for adjustPoints"
+  },
+  "noLoyaltyTransactions": "No loyalty transactions.",
+  "@noLoyaltyTransactions": {
+    "description": "Batch B translation key for noLoyaltyTransactions"
+  },
+  "halkhataArNotice": "Balances are live reflections of ERPNext Accounts Receivable. Collections are recorded via the Money module.",
+  "@halkhataArNotice": {
+    "description": "Batch B translation key for halkhataArNotice"
+  },
+  "noOutstandingDuesCustomer": "No outstanding dues. Customer account is fully cleared.",
+  "@noOutstandingDuesCustomer": {
+    "description": "Batch B translation key for noOutstandingDuesCustomer"
+  },
+  "apparelPreferencesLabel": "Apparel Preferences (comma-separated)",
+  "@apparelPreferencesLabel": {
+    "description": "Batch B translation key for apparelPreferencesLabel"
+  },
+  "customerRegNotice": "Note: A customer becomes a member with Name + (Phone or Email). Auto-enrolled in Tillpost Rewards.",
+  "@customerRegNotice": {
+    "description": "Batch B translation key for customerRegNotice"
+  },
+  "saveCustomer": "SAVE CUSTOMER",
+  "@saveCustomer": {
+    "description": "Batch B translation key for saveCustomer"
+  },
+  "customerNameRequired": "Customer Name *",
+  "@customerNameRequired": {
+    "description": "Batch B translation key for customerNameRequired"
+  },
+  "mobilePhone": "Mobile Phone",
+  "@mobilePhone": {
+    "description": "Batch B translation key for mobilePhone"
+  },
+  "addressOptional": "Address (Optional)",
+  "@addressOptional": {
+    "description": "Batch B translation key for addressOptional"
+  },
+  "addressLabel": "Address",
+  "@addressLabel": {
+    "description": "Batch B translation key for addressLabel"
+  },
+  "dobOptional": "Date of Birth (Optional)",
+  "@dobOptional": {
+    "description": "Batch B translation key for dobOptional"
+  },
+  "dobLabel": "Date of Birth (YYYY-MM-DD)",
+  "@dobLabel": {
+    "description": "Batch B translation key for dobLabel"
+  },
+  "notesPreferencesOptional": "Notes / Preferences (Optional)",
+  "@notesPreferencesOptional": {
+    "description": "Batch B translation key for notesPreferencesOptional"
+  },
+  "customerDetailsNotes": "Customer Details / Notes",
+  "@customerDetailsNotes": {
+    "description": "Batch B translation key for customerDetailsNotes"
+  },
+  "deleteCustomer": "Delete Customer",
+  "@deleteCustomer": {
+    "description": "Batch B translation key for deleteCustomer"
+  },
+  "saveApparelPreferences": "SAVE PREFERENCES",
+  "@saveApparelPreferences": {
+    "description": "Button label to save customer apparel preferences"
+  },
+  "customerTabPurchases": "Purchases",
+  "@customerTabPurchases": {
+    "description": "Customer screen purchases tab"
+  },
+  "totalLiquidAssetsUpper": "TOTAL LIQUID ASSETS",
+  "@totalLiquidAssetsUpper": {
+    "description": "Batch C translation key for totalLiquidAssetsUpper"
+  },
+  "reviewVouchers": "Review Vouchers",
+  "@reviewVouchers": {
+    "description": "Batch C translation key for reviewVouchers"
+  },
+  "chartOfAccounts": "Canonical Accounts (Chart of Accounts)",
+  "@chartOfAccounts": {
+    "description": "Batch C translation key for chartOfAccounts"
+  },
+  "moneyFlowBreakdown": "Money Flow & Operational Breakdown",
+  "@moneyFlowBreakdown": {
+    "description": "Batch C translation key for moneyFlowBreakdown"
+  },
+  "liquidAccountsBreakdown": "Liquid Accounts Breakdown",
+  "@liquidAccountsBreakdown": {
+    "description": "Batch C translation key for liquidAccountsBreakdown"
+  },
+  "cashAccountsUpper": "CASH ACCOUNTS",
+  "@cashAccountsUpper": {
+    "description": "Batch C translation key for cashAccountsUpper"
+  },
+  "bankAccountsUpper": "BANK ACCOUNTS",
+  "@bankAccountsUpper": {
+    "description": "Batch C translation key for bankAccountsUpper"
+  },
+  "digitalWalletsUpper": "DIGITAL WALLETS",
+  "@digitalWalletsUpper": {
+    "description": "Batch C translation key for digitalWalletsUpper"
+  },
+  "recentGlEntries": "Recent General Ledger Entries",
+  "@recentGlEntries": {
+    "description": "Batch C translation key for recentGlEntries"
+  },
+  "noGlEntriesFound": "No GL entries found.",
+  "@noGlEntriesFound": {
+    "description": "Batch C translation key for noGlEntriesFound"
+  },
+  "unifiedCashbookTitle": "Unified Cashbook & Transaction Register",
+  "@unifiedCashbookTitle": {
+    "description": "Batch C translation key for unifiedCashbookTitle"
+  },
+  "cashbookSubtitle": "Auditable general ledger cash & bank transactions with running balance",
+  "@cashbookSubtitle": {
+    "description": "Batch C translation key for cashbookSubtitle"
+  },
+  "exportCsv": "Export CSV",
+  "@exportCsv": {
+    "description": "Batch C translation key for exportCsv"
+  },
+  "searchCashbookHint": "Search remarks, voucher no, party...",
+  "@searchCashbookHint": {
+    "description": "Batch C translation key for searchCashbookHint"
+  },
+  "allAccounts": "All Accounts",
+  "@allAccounts": {
+    "description": "Batch C translation key for allAccounts"
+  },
+  "moneyIn": "Money In (Inflow)",
+  "@moneyIn": {
+    "description": "Batch C translation key for moneyIn"
+  },
+  "moneyOut": "Money Out (Outflow)",
+  "@moneyOut": {
+    "description": "Batch C translation key for moneyOut"
+  },
+  "noCashbookEntries": "No cashbook entries match current filters.",
+  "@noCashbookEntries": {
+    "description": "Batch C translation key for noCashbookEntries"
+  },
+  "tableAccount": "ACCOUNT",
+  "@tableAccount": {
+    "description": "Batch C translation key for tableAccount"
+  },
+  "tableVoucher": "VOUCHER",
+  "@tableVoucher": {
+    "description": "Batch C translation key for tableVoucher"
+  },
+  "tableRemarks": "REMARKS / NARRATION",
+  "@tableRemarks": {
+    "description": "Batch C translation key for tableRemarks"
+  },
+  "tableIn": "IN (+)",
+  "@tableIn": {
+    "description": "Batch C translation key for tableIn"
+  },
+  "tableOut": "OUT (-)",
+  "@tableOut": {
+    "description": "Batch C translation key for tableOut"
+  },
+  "tableRunningBal": "RUNNING BAL",
+  "@tableRunningBal": {
+    "description": "Batch C translation key for tableRunningBal"
+  },
+  "cashDeskReconTitle": "Cash Desk End-of-Day Reconciliation",
+  "@cashDeskReconTitle": {
+    "description": "Batch C translation key for cashDeskReconTitle"
+  },
+  "cashDeskReconSubtitle": "Match physical cash in till with ERPNext POS cash transactions",
+  "@cashDeskReconSubtitle": {
+    "description": "Batch C translation key for cashDeskReconSubtitle"
+  },
+  "denominations": "Denominations",
+  "@denominations": {
+    "description": "Batch C translation key for denominations"
+  },
+  "recalculateTill": "Re-Calculate Till",
+  "@recalculateTill": {
+    "description": "Batch C translation key for recalculateTill"
+  },
+  "cashRegisterShiftsTitle": "Cash Register Shifts & Drawer Audit Sessions",
+  "@cashRegisterShiftsTitle": {
+    "description": "Batch C translation key for cashRegisterShiftsTitle"
+  },
+  "openShift": "Open Shift",
+  "@openShift": {
+    "description": "Batch C translation key for openShift"
+  },
+  "closeShift": "Close Shift",
+  "@closeShift": {
+    "description": "Batch C translation key for closeShift"
+  },
+  "noCashRegisterSessions": "No cash register sessions recorded yet.",
+  "@noCashRegisterSessions": {
+    "description": "Batch C translation key for noCashRegisterSessions"
+  },
+  "activeShiftBadge": "ACTIVE SHIFT",
+  "@activeShiftBadge": {
+    "description": "Batch C translation key for activeShiftBadge"
+  },
+  "operationalExpensesTitle": "Operational Expenses",
+  "@operationalExpensesTitle": {
+    "description": "Batch C translation key for operationalExpensesTitle"
+  },
+  "operationalExpensesSubtitle": "Record store expenses directly into native ERPNext Journal Entries",
+  "@operationalExpensesSubtitle": {
+    "description": "Batch C translation key for operationalExpensesSubtitle"
+  },
+  "expenseVouchersApprovals": "Expense Vouchers & Approvals",
+  "@expenseVouchersApprovals": {
+    "description": "Batch C translation key for expenseVouchersApprovals"
+  },
+  "noPendingVouchers": "No pending expense vouchers requiring approval.",
+  "@noPendingVouchers": {
+    "description": "Batch C translation key for noPendingVouchers"
+  },
+  "expenseAccountsTitle": "Expense Accounts (ERPNext Chart of Accounts)",
+  "@expenseAccountsTitle": {
+    "description": "Batch C translation key for expenseAccountsTitle"
+  },
+  "noExpenseAccounts": "No expense accounts discovered in ERPNext.",
+  "@noExpenseAccounts": {
+    "description": "Batch C translation key for noExpenseAccounts"
+  },
+  "recentLedgerExpenses": "Recent Ledger Expense Transactions",
+  "@recentLedgerExpenses": {
+    "description": "Batch C translation key for recentLedgerExpenses"
+  },
+  "noExpenseEntries": "No expense entries found.",
+  "@noExpenseEntries": {
+    "description": "Batch C translation key for noExpenseEntries"
+  },
+  "receiveAndPayTitle": "Receive & Pay (Customer Collections & Supplier Settlements)",
+  "@receiveAndPayTitle": {
+    "description": "Batch C translation key for receiveAndPayTitle"
+  },
+  "receiveAndPaySubtitle": "Native ERPNext Payment Entry records linked directly to customer receivables and supplier payables",
+  "@receiveAndPaySubtitle": {
+    "description": "Batch C translation key for receiveAndPaySubtitle"
+  },
+  "customerDueCollectionTitle": "Customer Due Collection (Halkhata)",
+  "@customerDueCollectionTitle": {
+    "description": "Batch C translation key for customerDueCollectionTitle"
+  },
+  "customerDueCollectionSubtitle": "Collect outstanding customer balances into Cash, Bank, bKash, or Nagad.",
+  "@customerDueCollectionSubtitle": {
+    "description": "Batch C translation key for customerDueCollectionSubtitle"
+  },
+  "recordCustomerPayment": "Record Customer Payment",
+  "@recordCustomerPayment": {
+    "description": "Batch C translation key for recordCustomerPayment"
+  },
+  "supplierBillSettlementTitle": "Supplier Bill Settlement (Payable)",
+  "@supplierBillSettlementTitle": {
+    "description": "Batch C translation key for supplierBillSettlementTitle"
+  },
+  "supplierBillSettlementSubtitle": "Pay supplier procurement invoices from Cash or Bank.",
+  "@supplierBillSettlementSubtitle": {
+    "description": "Batch C translation key for supplierBillSettlementSubtitle"
+  },
+  "paySupplierBill": "Pay Supplier Bill",
+  "@paySupplierBill": {
+    "description": "Batch C translation key for paySupplierBill"
+  },
+  "nonPosOtherIncome": "Non-POS Other Income",
+  "@nonPosOtherIncome": {
+    "description": "Batch C translation key for nonPosOtherIncome"
+  },
+  "recordOtherIncome": "Record Other Income",
+  "@recordOtherIncome": {
+    "description": "Batch C translation key for recordOtherIncome"
+  },
+  "otherIncomeSubtitle": "Record scrap carton sales, commission income, or bank interest into native ERPNext Indirect Income.",
+  "@otherIncomeSubtitle": {
+    "description": "Batch C translation key for otherIncomeSubtitle"
+  },
+  "internalTransfersTitle": "Internal Account Transfers & Card Batch Settlements",
+  "@internalTransfersTitle": {
+    "description": "Batch C translation key for internalTransfersTitle"
+  },
+  "internalTransfersSubtitle": "Never counted as business revenue or expense • Pure asset ledger reallocations",
+  "@internalTransfersSubtitle": {
+    "description": "Batch C translation key for internalTransfersSubtitle"
+  },
+  "internalAccountTransfer": "Internal Account Transfer",
+  "@internalAccountTransfer": {
+    "description": "Batch C translation key for internalAccountTransfer"
+  },
+  "internalTransferSubtitle": "Transfer money between Shop Cash, Bank, Petty Cash, and MFS Wallets.",
+  "@internalTransferSubtitle": {
+    "description": "Batch C translation key for internalTransferSubtitle"
+  },
+  "newAccountTransfer": "New Account Transfer",
+  "@newAccountTransfer": {
+    "description": "Batch C translation key for newAccountTransfer"
+  },
+  "cardSettlementBatchTitle": "Card Settlement Batch Clearing",
+  "@cardSettlementBatchTitle": {
+    "description": "Batch C translation key for cardSettlementBatchTitle"
+  },
+  "cardSettlementSubtitle": "Settle POS card swipes from Card Settlement clearing account into Shop Bank with processing fees.",
+  "@cardSettlementSubtitle": {
+    "description": "Batch C translation key for cardSettlementSubtitle"
+  },
+  "settleCardBatch": "Settle Card Batch to Bank",
+  "@settleCardBatch": {
+    "description": "Batch C translation key for settleCardBatch"
+  },
+  "bankWalletVerificationTitle": "Bank & Wallet Statement Verification",
+  "@bankWalletVerificationTitle": {
+    "description": "Batch C translation key for bankWalletVerificationTitle"
+  },
+  "bankWalletVerificationSubtitle": "Compare physical bank or MFS statement balance against ERPNext General Ledger",
+  "@bankWalletVerificationSubtitle": {
+    "description": "Batch C translation key for bankWalletVerificationSubtitle"
+  },
+  "reconcileStatement": "Reconcile Statement",
+  "@reconcileStatement": {
+    "description": "Batch C translation key for reconcileStatement"
+  },
+  "activeAccountBookBalances": "Active Account Book Balances for Verification",
+  "@activeAccountBookBalances": {
+    "description": "Batch C translation key for activeAccountBookBalances"
+  },
+  "verifyStatement": "Verify Statement",
+  "@verifyStatement": {
+    "description": "Batch C translation key for verifyStatement"
+  },
+  "loansFinancingEquityTitle": "Loans, Financing & Owner Equity",
+  "@loansFinancingEquityTitle": {
+    "description": "Batch C translation key for loansFinancingEquityTitle"
+  },
+  "loansFinancingEquitySubtitle": "Natively tracks Capital Stock, Owner Drawings, and Principal/Interest splits",
+  "@loansFinancingEquitySubtitle": {
+    "description": "Batch C translation key for loansFinancingEquitySubtitle"
+  },
+  "ownerCapitalDrawings": "Owner Capital / Drawings",
+  "@ownerCapitalDrawings": {
+    "description": "Batch C translation key for ownerCapitalDrawings"
+  },
+  "payLoanEmi": "Pay Loan EMI",
+  "@payLoanEmi": {
+    "description": "Batch C translation key for payLoanEmi"
+  },
+  "activeLoansBorrowings": "Active Loans & Borrowings",
+  "@activeLoansBorrowings": {
+    "description": "Batch C translation key for activeLoansBorrowings"
+  },
+  "noActiveLoans": "No active loans configured.",
+  "@noActiveLoans": {
+    "description": "Batch C translation key for noActiveLoans"
+  },
+  "recurringBudgetsTitle": "Recurring Obligations & Monthly Budgets",
+  "@recurringBudgetsTitle": {
+    "description": "Batch C translation key for recurringBudgetsTitle"
+  },
+  "recurringBudgetsSubtitle": "Proactively manage monthly shop rent, bills, staff salaries, and spending limits",
+  "@recurringBudgetsSubtitle": {
+    "description": "Batch C translation key for recurringBudgetsSubtitle"
+  },
+  "recurringObligations": "Recurring Obligations",
+  "@recurringObligations": {
+    "description": "Batch C translation key for recurringObligations"
+  },
+  "noRecurringObligations": "No recurring obligations recorded.",
+  "@noRecurringObligations": {
+    "description": "Batch C translation key for noRecurringObligations"
+  },
+  "monthlyCategoryBudgets": "Monthly Category Budgets",
+  "@monthlyCategoryBudgets": {
+    "description": "Batch C translation key for monthlyCategoryBudgets"
+  },
+  "setBudget": "Set Budget",
+  "@setBudget": {
+    "description": "Batch C translation key for setBudget"
+  },
+  "noBudgetCaps": "No budget caps set for this period.",
+  "@noBudgetCaps": {
+    "description": "Batch C translation key for noBudgetCaps"
+  },
+  "purchasingPayablesTitle": "Purchasing Payables & Procurement Overview",
+  "@purchasingPayablesTitle": {
+    "description": "Batch C translation key for purchasingPayablesTitle"
+  },
+  "purchasingPayablesSubtitle": "Track vendor liabilities and inventory procurement spend",
+  "@purchasingPayablesSubtitle": {
+    "description": "Batch C translation key for purchasingPayablesSubtitle"
+  },
+  "procurementIntegration": "Procurement Integration",
+  "@procurementIntegration": {
+    "description": "Batch C translation key for procurementIntegration"
+  },
+  "procurementIntegrationDesc": "Purchasing transactions recorded in the Purchasing module update inventory stock balances and credit accounts payable automatically via native ERPNext double-entry accounting.",
+  "@procurementIntegrationDesc": {
+    "description": "Batch C translation key for procurementIntegrationDesc"
+  },
+  "openPurchasingModule": "Open Purchasing Module [Purchasing Tab in Sidebar]",
+  "@openPurchasingModule": {
+    "description": "Batch C translation key for openPurchasingModule"
+  },
+  "financialControlsTitle": "Financial Controls & Approval Policies",
+  "@financialControlsTitle": {
+    "description": "Batch C translation key for financialControlsTitle"
+  },
+  "financialControlsSubtitle": "Govern shop cash limits, petty cash thresholds, and approval chains",
+  "@financialControlsSubtitle": {
+    "description": "Batch C translation key for financialControlsSubtitle"
+  },
+  "expenseApprovalLimits": "Expense Approval Limits (BDT)",
+  "@expenseApprovalLimits": {
+    "description": "Batch C translation key for expenseApprovalLimits"
+  },
+  "quickFinancialActions": "Quick Financial Actions",
+  "@quickFinancialActions": {
+    "description": "Batch C translation key for quickFinancialActions"
+  },
+  "recordStoreExpense": "Record Store Expense",
+  "@recordStoreExpense": {
+    "description": "Batch C translation key for recordStoreExpense"
+  },
+  "expenseCategoryAccount": "Expense Category Account",
+  "@expenseCategoryAccount": {
+    "description": "Batch C translation key for expenseCategoryAccount"
+  },
+  "paidVia": "Paid Via",
+  "@paidVia": {
+    "description": "Batch C translation key for paidVia"
+  },
+  "cashTill": "Cash (Store Till)",
+  "@cashTill": {
+    "description": "Batch C translation key for cashTill"
+  },
+  "shopBank": "Shop Bank",
+  "@shopBank": {
+    "description": "Batch C translation key for shopBank"
+  },
+  "bKashWallet": "bKash Wallet",
+  "@bKashWallet": {
+    "description": "Batch C translation key for bKashWallet"
+  },
+  "nagadWallet": "Nagad Wallet",
+  "@nagadWallet": {
+    "description": "Batch C translation key for nagadWallet"
+  },
+  "pettyCash": "Petty Cash",
+  "@pettyCash": {
+    "description": "Batch C translation key for pettyCash"
+  },
+  "remarksMemo": "Remarks / Memo",
+  "@remarksMemo": {
+    "description": "Batch C translation key for remarksMemo"
+  },
+  "expenseRemarksHint": "e.g. Store tea & snacks, bulb replacement",
+  "@expenseRemarksHint": {
+    "description": "Batch C translation key for expenseRemarksHint"
+  },
+  "submitExpense": "Submit Expense",
+  "@submitExpense": {
+    "description": "Batch C translation key for submitExpense"
+  },
+  "collectCustomerDue": "Collect Customer Due (Receive)",
+  "@collectCustomerDue": {
+    "description": "Batch C translation key for collectCustomerDue"
+  },
+  "refInvoicePhone": "Reference / Invoice / Phone",
+  "@refInvoicePhone": {
+    "description": "Batch C translation key for refInvoicePhone"
+  },
+  "recordCollection": "Record Collection",
+  "@recordCollection": {
+    "description": "Batch C translation key for recordCollection"
+  },
+  "dateRangeColon": "Date Range: ",
+  "@dateRangeColon": {
+    "description": "Batch C translation key for dateRangeColon"
+  },
+  "yesterday": "Yesterday",
+  "@yesterday": {
+    "description": "Batch C translation key for yesterday"
+  },
+  "last7Days": "Last 7 Days",
+  "@last7Days": {
+    "description": "Batch C translation key for last7Days"
+  },
+  "last30Days": "Last 30 Days",
+  "@last30Days": {
+    "description": "Batch C translation key for last30Days"
+  },
+  "grossSales": "Gross Sales",
+  "@grossSales": {
+    "description": "Batch C translation key for grossSales"
+  },
+  "netSales": "Net Sales",
+  "@netSales": {
+    "description": "Batch C translation key for netSales"
+  },
+  "grossMarginPct": "Gross Margin %",
+  "@grossMarginPct": {
+    "description": "Batch C translation key for grossMarginPct"
+  },
+  "cashCollected": "Cash Collected",
+  "@cashCollected": {
+    "description": "Batch C translation key for cashCollected"
+  },
+  "customerDuesHalkhata": "Customer Dues (Halkhata)",
+  "@customerDuesHalkhata": {
+    "description": "Batch C translation key for customerDuesHalkhata"
+  },
+  "supplierPayables": "Supplier Payables",
+  "@supplierPayables": {
+    "description": "Batch C translation key for supplierPayables"
+  },
+  "inventoryValuation": "Inventory Valuation",
+  "@inventoryValuation": {
+    "description": "Batch C translation key for inventoryValuation"
+  },
+  "businessInsightsActionCentre": "Business Insights & Action Centre",
+  "@businessInsightsActionCentre": {
+    "description": "Batch C translation key for businessInsightsActionCentre"
+  },
+  "takeAction": "Take Action",
+  "@takeAction": {
+    "description": "Batch C translation key for takeAction"
+  },
+  "executeAction": "Execute Action",
+  "@executeAction": {
+    "description": "Batch C translation key for executeAction"
+  },
+  "markReviewed": "Mark Reviewed",
+  "@markReviewed": {
+    "description": "Batch C translation key for markReviewed"
+  },
+  "categoryBreakdownMargin": "Dynamic Category Breakdown & Margin %",
+  "@categoryBreakdownMargin": {
+    "description": "Batch C translation key for categoryBreakdownMargin"
+  },
+  "paymentMethodDistribution": "Payment Method Distribution",
+  "@paymentMethodDistribution": {
+    "description": "Batch C translation key for paymentMethodDistribution"
+  },
+  "financialHealthTab": "Financial Health",
+  "@financialHealthTab": {
+    "description": "Batch C translation key for financialHealthTab"
+  },
+  "inPlainBusinessLanguage": "In Plain Business Language",
+  "@inPlainBusinessLanguage": {
+    "description": "Batch C translation key for inPlainBusinessLanguage"
+  },
+  "profitAndLossSummary": "Profit & Loss Summary (GL Source)",
+  "@profitAndLossSummary": {
+    "description": "Batch C translation key for profitAndLossSummary"
+  },
+  "balanceSheetHighlights": "Balance Sheet Highlights",
+  "@balanceSheetHighlights": {
+    "description": "Batch C translation key for balanceSheetHighlights"
+  },
+  "operatingCashFlow": "Operating Cash Flow",
+  "@operatingCashFlow": {
+    "description": "Batch C translation key for operatingCashFlow"
+  },
+  "dataHealthDiagnostics": "Data Integrity & Diagnostic Audit",
+  "@dataHealthDiagnostics": {
+    "description": "Batch C translation key for dataHealthDiagnostics"
+  },
+  "updateItemRates": "Update Item Rates",
+  "@updateItemRates": {
+    "description": "Batch C translation key for updateItemRates"
+  },
+  "groundedAiAssistant": "Grounded Business Intelligence Assistant",
+  "@groundedAiAssistant": {
+    "description": "Batch C translation key for groundedAiAssistant"
+  },
+  "summarizeTodayPerformance": "Summarize today's performance",
+  "@summarizeTodayPerformance": {
+    "description": "Batch C translation key for summarizeTodayPerformance"
+  },
+  "aiAssistantConfig": "AI Assistant Configuration",
+  "@aiAssistantConfig": {
+    "description": "Batch C translation key for aiAssistantConfig"
+  },
+  "openAiEndpointUrl": "OpenAI-Compatible Endpoint URL",
+  "@openAiEndpointUrl": {
+    "description": "Batch C translation key for openAiEndpointUrl"
+  },
+  "anonymizeShopData": "Anonymize Shop Data",
+  "@anonymizeShopData": {
+    "description": "Batch C translation key for anonymizeShopData"
+  },
+  "testConnection": "Test Connection",
+  "@testConnection": {
+    "description": "Batch C translation key for testConnection"
+  },
+  "saveSettings": "Save Settings",
+  "@saveSettings": {
+    "description": "Batch C translation key for saveSettings"
+  },
+  "executivePerformanceOverview": "Executive Performance Overview",
+  "@executivePerformanceOverview": {
+    "description": "Batch C translation key for executivePerformanceOverview"
+  },
+  "salesTrendOverTime": "Sales Trend (Over Time)",
+  "@salesTrendOverTime": {
+    "description": "Batch C translation key for salesTrendOverTime"
+  },
+  "paymentDistribution": "Payment Distribution",
+  "@paymentDistribution": {
+    "description": "Batch C translation key for paymentDistribution"
+  },
+  "dailyRevenuePosHalkhata": "Daily Revenue (Live POS vs Historical)",
+  "@dailyRevenuePosHalkhata": {
+    "description": "Batch C translation key for dailyRevenuePosHalkhata"
+  },
+  "noSalesTrendPoints": "No sales trend points recorded in this period.",
+  "@noSalesTrendPoints": {
+    "description": "Batch C translation key for noSalesTrendPoints"
+  },
+  "recordExpenseMoney": "Record Expense",
+  "initialSecuritySetupUpper": "INITIAL SECURITY SETUP",
+  "initialSecuritySetupDesc": "Configure normal operator access and elevated Master Control credentials for this Tillpost terminal.",
+  "normalOperatorPinHint": "Normal Operator Password / PIN (Min 4 chars)",
+  "masterControlPasswordHint": "Master Control Password (Min 6 chars)",
+  "confirmMasterControlPasswordHint": "Confirm Master Control Password",
+  "initializeSecurityBtn": "INITIALIZE SECURITY",
+  "recoveryFlowDescription": "Use this recovery flow to regain access if credentials are lost or forgotten.\nTo routinely change active passwords, sign in and use Settings.",
+  "authWithMasterToResetPin": "Authenticate with Master Control to reset and assign a new Operator PIN.",
+  "masterControlPasswordLabel": "Master Control Password",
+  "newOperatorPinHint": "New Operator PIN (min 4 characters)",
+  "confirmNewOperatorPinHint": "Confirm New Operator PIN",
+  "authWithFrappeToResetMaster": "Authenticate with Frappe / ERPNext System Administrator password to reset Master Control.",
+  "frappeAdminPasswordLabel": "Frappe Administrator Password",
+  "newMasterPasswordHint": "New Master Control Password (min 6 characters)",
+  "confirmNewMasterPasswordHint": "Confirm New Master Password",
+  "newOperatorPinOptionalHint": "New Operator PIN (Optional, min 4 chars)",
+  "operatorPinResetSuccess": "Operator PIN reset successfully. Please sign in.",
+  "masterControlResetSuccess": "Master Control reset successfully. Please sign in.",
+  "targetPrefix": "Target: ",
+  "notConfigured": "Not Configured",
+  "shopEngineStartingUpDesc": "Tillpost is starting up the local shop engine.\nThis usually takes 15–30 seconds after boot.",
+  "masterControlElevationTitle": "MASTER CONTROL ELEVATION",
+  "masterControlElevationDesc": "Destructive operations (permanent catalog deletion, category removal) require Master Administrator authentication.\n\nElevated session remains unlocked for 15 minutes.",
+  "enterMasterPasswordHint": "Enter Master Administrator Password",
+  "unlockMasterControlBtn": "UNLOCK MASTER CONTROL",
+  "preDeleteDependencyAuditTitle": "PRE-DELETE DEPENDENCY AUDIT",
+  "badgeTotalSelected": "TOTAL SELECTED",
+  "badgeDemoPurge": "DEMO PURGE",
+  "badgeSafeToPurge": "SAFE TO PURGE",
+  "badgeBlockedByHistory": "BLOCKED BY HISTORY",
+  "realBusinessRecordsSafeNotice": "Real Business Records: Items with historical sales invoices or stock ledger entries cannot be permanently destroyed. ERPNext will safely DEACTIVATE them instead to protect accounting integrity.",
+  "blockedProductsDetail": "Blocked Products Detail:",
+  "allZeroDepsNotice": "All selected products have zero historical financial dependencies and can be safely purged from the ERPNext master database.",
+  "proceedPurgeAndDeactivate": "PROCEED (PURGE & DEACTIVATE)",
+  "permanentlyPurgeDemoData": "PERMANENTLY PURGE ALL DEMO DATA",
+  "confirmPermanentPurge": "CONFIRM PERMANENT PURGE",
+  "managedThroughErpnextBackendDesc": "This section is managed through ERPNext v16 backend. The Tillpost cashier workspace is available in Home.",
+  "returnToPosHomeBtn": "Return to POS [Home]",
+  "erpnextBackend": "ERPNext Backend",
+  "saveChangesUpper": "SAVE CHANGES",
+  "printBarcodeStickersThermal": "Print Barcode Stickers (Thermal)",
+  "sendViaWhatsApp": "Send via WhatsApp",
+  "copyText": "Copy Text",
+  "receiptCopied": "Receipt copied to clipboard",
+  "invalidBdPhone": "Enter a valid BD mobile number (01XXXXXXXXX)",
+  "whatsAppLaunchFailed": "Could not open WhatsApp",
+  "enterToSignIn": "Enter ↵ to sign in",
+  "scanToPairCaption": "Scan with Tillpost Android to Pair & Authenticate",
+  "waitingForPhone": "Waiting for phone…",
+  "devicePaired": "{name} — Paired",
+  "@devicePaired": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "unpairDevice": "Unpair",
+  "developerMode": "Developer Mode",
+  "enterSandboxTitle": "Enter Sandbox?",
+  "enterSandboxBody": "Everything you do here uses practice data, separate from the real shop.",
+  "enterSandboxBtn": "Enter Sandbox",
+  "sandboxBanner": "SANDBOX — practice data, separate from the real shop",
+  "exitSandbox": "Exit",
+  "serverUnreachable": "Can't reach the shop server. Check that it is running, then retry.",
+  "serverNotConfigured": "Shop server address is not set. Set TILLPOST_SERVER_URL and restart.",
+  "sendViaTelegram": "Telegram",
+  "sendViaSms": "SMS",
+  "sendViaEmail": "Email",
+  "customerEmailPrompt": "Customer Email",
+  "invalidEmail": "Enter a valid email address",
+  "shareLaunchFailed": "Could not open the app for sending",
+  "receiptsWaiting": "{count} receipts waiting to send",
+  "@receiptsWaiting": {
+    "description": "Sync pill: receipts not yet delivered to WhatsApp/SMS",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "receiptsWaitingLabel": "Receipts waiting"
+}

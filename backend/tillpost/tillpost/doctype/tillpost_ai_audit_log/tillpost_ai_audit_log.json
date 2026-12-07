@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "creation": "2026-10-31 20:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "query_time",
+  "user",
+  "model_used",
+  "tokens_used",
+  "section_break_content",
+  "question",
+  "context_summary",
+  "response_text"
+ ],
+ "fields": [
+  {
+   "fieldname": "query_time",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Timestamp",
+   "reqd": 1
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "User"
+  },
+  {
+   "fieldname": "model_used",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Model Used"
+  },
+  {
+   "default": "0",
+   "fieldname": "tokens_used",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Tokens Used"
+  },
+  {
+   "fieldname": "section_break_content",
+   "fieldtype": "Section Break",
+   "label": "Query & Response"
+  },
+  {
+   "fieldname": "question",
+   "fieldtype": "Small Text",
+   "label": "Question",
+   "reqd": 1
+  },
+  {
+   "fieldname": "context_summary",
+   "fieldtype": "Small Text",
+   "label": "Context Summary"
+  },
+  {
+   "fieldname": "response_text",
+   "fieldtype": "Long Text",
+   "label": "Response"
+  }
+ ],
+ "modified": "2026-10-31 20:00:00",
+ "modified_by": "Administrator",
+ "module": "Tillpost",
+ "name": "Tillpost AI Audit Log",
+ "naming_rule": "Expression",
+ "autoname": "format:AI-LOG-{YYYY}-{MM}-{#####}",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ]
+}

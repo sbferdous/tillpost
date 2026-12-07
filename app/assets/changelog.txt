@@ -1,0 +1,60 @@
+62|2026-12-07|Fixes and improvements
+61|2026-12-06|New colours stay in the suggestions; tap a product photo: Delete / Delete & retake; Studios photo editor support (withdraw remade pictures)
+60|2026-12-06|Quick sell works again (the archive had switched its helper off); + New fabric on Enter products and Edit
+59|2026-12-05|Adding products: only the selling price is required; No colour / No size; save with 0 pieces; nameless saves are always a new product
+58|2026-12-05|Archived products leave the phone's product list and the PC Products screen
+57|2026-12-05|Shop re-entry: Enter products (one product with its colours and sizes, Save & print on the phone), Categories with types, product photos with the phone camera, Edit product page, photo thumbnails, What's missing by category, Bluetooth printer fix, stickers use the product name
+56|2026-12-05|Phones: offline pages show what was saved; server back on the shop PC
+55|2026-12-03|Phone v2: sign-in with PIN/fingerprint, offline stock and price stickers
+54|2026-11-30|Phone camera fills the strip again (barcodes only, QR ignored)
+53|2026-11-30|Phone camera: shows the whole camera picture (no scan window), so Supplier return and Sticker check scan again; bigger camera strip
+52|2026-11-26|Phone camera: scans the whole visible preview (no red box), barcodes only
+51|2026-11-26|Phone counter: 'Not in POS' quick sale (type what + price, sorted out after the fair)
+50|2026-11-25|Phone camera: scans only inside the red box, barcodes only (hang-tag QR ignored), 1.2 s pause between reads
+49|2026-11-25|Stickers: colour name turned off for now
+48|2026-11-25|Phone Sticker check: Print on scan, rescanned sticker jumps to top, tap a row for details, printed badge, swipe to remove
+47|2026-11-25|Scan to print: shows each scanned product's details, scans queue so none is lost
+46|2026-11-24|Phone counter: Discount button, hold carts, receipt phone (receipts now sent from phone sales)
+45|2026-11-23|Sticker check: the scan list is saved (leave and come back), print any scanned sticker again from the list
+44|2026-11-23|Sticker check on the phone: scan the shelf, flag dead stickers, list stock without a sticker, print the missing ones on the laptop
+43|2026-11-22|Scan to print: scan an old sticker to reprint it (same number), or a product/box barcode to print one
+42|2026-11-22|Fair tools: sticker-name check before printing, torn-sticker replacement, quick stock (Add/Remove/Set) on PC and phone, phone scan opens the product, phone prints on the laptop's printer
+41|2026-11-21|Box sticker: one product-barcode sticker for a box of identical pieces (scan per piece sold)
+40|2026-11-20|Receipts: full WhatsApp receipt (date, cashier, paid/change, stickers, return policy, website); short plain-letter SMS naming each product + sticker digits
+39|2026-11-20|Convert: new product needs its own name; can't join the converted product's family
+38|2026-11-20|Convert a product into others (saree -> 1/2 piece), cost shared, stickers retired; no spaces in new codes
+37|2026-11-20|Fixes and improvements
+36|2026-11-19|Every product shows its supplier and memo number in the Products list and details
+35|2026-11-18|Sticker studio (select/unselect, tray, whole memo, sizes, live print progress, print the rest, history), full product details with supplier/memo, Fix product editor (quality/size/colour/prices/barcode), phone Suppliers menu with scan-to-return, safer Bluetooth printing
+34|2026-11-18|Barcode Generator: the Print Stickers button prints everything ticked (was only the first), asks before big batches
+33|2026-11-18|Barcode Generator shows the real sticker and prints straight to the MP-58T (38x25 / 45x35); stickers print a short name guess until names are checked in Products > Sticker names
+32|2026-11-18|MP-58T sticker printing (Label mode, USB + Bluetooth), new sticker design with logo/short name/details, every sticker is its own piece (scan to return/exchange, supplier memo lookup, phone camera scan), Sticker names list, discount asks password only below buying price, Dhaka time
+31|2026-11-18|MP-58T printer (receipts + 38x25/45x35 stickers), discount asks the password only below buying price, new categories on phones, no empty duplicate products, refunds go back the way they were paid, Dhaka time, cart kept on resize, safer updates
+30|2026-11-17|Audit fixes: one sale per checkout; phone offline sales sync; no hanging screens; money saved once; cash counts minus change; return credit lands on the right memo; safe permanent delete; purchase memo list shows returns clearly; exchange difference cash or owed.
+29|2026-11-16|Purchases: a return or exchange takes money off what is owed on the memo (never booked as cash, never returns the rickshaw fare). Market expenses on new memos are paid from Cash, not added to the supplier's bill. PC: the Website menu opens the website admin (it opened the counter).
+28|2026-11-16|Purchases: supplier exchange also works after the memo was sorted into sizes/colours (pick how many of each go back).
+27|2026-11-16|Purchases: return rejected pieces to the supplier even after the memo was sorted into sizes/colours (pick how many of each go back). Pay supplier button on each memo (part payments). Tillpost Studios: Add from gallery (full size).
+26|2026-11-16|Website is its own menu (PC sidebar and phone): every page's words and photos in English and Bangla, collections, products on the website, website messages, link status and Send now.
+25|2026-11-16|Tillpost Studios: phone camera keeps full-size photos, quick copy on the product, review of edited pictures (phone + PC Products tab). Website: collection, featured, show price, order and Bangla sizes/colours per product; Website → Collections. Phones can send big photos through the shop PC; photo previews work on phones.
+24|2026-11-14|Fix: sales were refused with 'cashier_id does not match authenticated session identity'. Restart the POS after updating, then ring up any refused sales again.
+23|2026-11-14|PC Products: one card per product with its sizes/colours; side panel shows size, colour, buying price and profit. Phone: pick the supplier when adding stock (its short code goes on the tags). Tags: the taka sign prints properly.
+22|2026-11-14|Phone: type any size ('Other size'), pants up to 46 inch. Same product in a new colour or size: just save as usual; existing colours/sizes get the new pieces. Returns refund the right amount when the cart had a discount.
+21|2026-11-14|Phone: 'More came in: add pieces' adds stock to a product you already have (no duplicates). Counters & phones list under the pairing QR (bigger QR). Returns refund the right amount when the cart had a discount.
+20|2026-11-13|Smoother PCs: screens stay open, switching back is instant. New online order beep. Delivery charge on Paid & done. Counters & phones list in Settings. Bangla product name for the website. Receipt exchange 3 days.
+19|2026-11-12|Products can go on the website: each product has a 'Website' button for photos, a description and a Show on website switch. New Online orders list under Sales for orders from the website (the website itself is still being built). Pieces held for a web order no longer count as stock at the counter.
+18|2026-11-12|Halkhata is now a record only: it no longer changes the cash in Finance (days already typed are moved automatically). Laptops sign in through the shop's Tailscale address when the shop's name can't be found.
+17|2026-11-11|Phone: fast stock listing (suggested names and prices, no-size pieces, Printed/Multicolour, buying price optional with a shop cost share) and undergarment packets — one sticker per packet; scanning it opens a picker for type, size and colour.
+16|2026-11-11|Finance ⋮ → Halkhata: type the old paper book day by day (opening cash, total sold, total spent). Sales go into shop cash, expenses out; shows money gone without a record.
+15|2026-11-11|PC: allocation no longer fails when a colour is typed in different letters (red / Red); allocation errors show inside the window. Phone: Pair with POS button in the top bar (scanner keeps working), Add products (new or from purchases) under Products, Shift removed.
+14|2026-11-11|Phone: new Pending pieces screen — sort purchase memo pieces into sizes and colours from the phone (menu → Pending pieces).
+13|2026-11-11|Whole app now looks like Finance and Reports (same buttons, cards, headers, ৳ 1,25,000 amounts). Receipts never get lost: they wait on the counter and resend when the internet or the SMS phone is back; offline sales upload on their own; receipts for offline sales carry the real invoice number.
+12|2026-11-10|Reports rebuilt like Finance: sales and profit vs before, 'What stands out' findings, best sellers, stock not selling, VAT collected; Reports on phones; Money renamed Finance; profit now shows losses
+11|2026-11-10|Money rebuilt (MoneyMatter style): account, loan and bill pages; search and filters in Activity; fix or remove entries; skip, pause and delete bills; hide or close accounts; shortcuts; phone home-screen Money widget
+10|2026-11-10|PC icon shows the logo
+9|2026-11-10|Shop logo icon, scanner beep, clearer connection status
+8|2026-11-09|Barcodes fixed; VAT added on top of price, on receipt and labels
+7|2026-11-09|Phone: Add product with camera colour finder. VAT per product (included in price). Money: (i) explanations, collect/pay dues, check with statement. Fix whole product (rename/category). All colour clashes fixed. Staff delete fixed.
+6|2026-11-09|Money: Accounts tab with account details, loans and installments, dues by party; fix colour short-code clashes (Green/Grey) when allocating variants
+5|2026-11-09|Fix: variant allocation on a shop without the Quality option; app version + update log in Settings and phone menu
+4|2026-11-08|Simple Money view, phone buying trip, product & sales filters
+3|2026-11-08|In-app updates for PCs and phones; daily backup at 13:00

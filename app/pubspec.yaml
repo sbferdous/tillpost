@@ -1,0 +1,68 @@
+name: app
+description: "Tillpost — offline-first retail POS"
+publish_to: 'none'
+
+version: 1.1.0+62
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+  mobile_scanner: ^7.4.2
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  qr_flutter: ^4.1.0
+  crypto: ^3.0.8
+  camera: ^0.12.2
+  image_picker: ^1.2.4
+  local_auth: ^3.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+  assets:
+    - assets/logo/
+    - assets/fonts/
+    - assets/changelog.txt
+    - assets/sounds/
+
+  fonts:
+    # Brand fonts (tillpost brand/fonts, SIL OFL): Jost for English and numbers, Anek Bangla for Bangla and ৳.
+    # Static weights cut from the variable files (fontTools instancer), so every weight renders the same everywhere.
+    - family: Jost
+      fonts:
+        - asset: assets/fonts/Jost-400.ttf
+          weight: 400
+        - asset: assets/fonts/Jost-500.ttf
+          weight: 500
+        - asset: assets/fonts/Jost-600.ttf
+          weight: 600
+        - asset: assets/fonts/Jost-700.ttf
+          weight: 700
+    - family: AnekBangla
+      fonts:
+        - asset: assets/fonts/AnekBangla-400.ttf
+          weight: 400
+        - asset: assets/fonts/AnekBangla-500.ttf
+          weight: 500
+        - asset: assets/fonts/AnekBangla-600.ttf
+          weight: 600
+        - asset: assets/fonts/AnekBangla-700.ttf
+          weight: 700
+    - family: NotoSansBengali
+      fonts:
+        - asset: assets/fonts/NotoSansBengali.ttf

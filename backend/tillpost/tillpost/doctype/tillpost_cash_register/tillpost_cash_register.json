@@ -1,0 +1,77 @@
+{
+ "actions": [],
+ "creation": "2026-11-01 10:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "register_name",
+  "cash_account",
+  "operating_mode",
+  "assigned_user",
+  "is_active",
+  "current_session"
+ ],
+ "fields": [
+  {
+   "fieldname": "register_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Register Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "cash_account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Cash Account",
+   "options": "Account",
+   "reqd": 1
+  },
+  {
+   "default": "Shared Register",
+   "fieldname": "operating_mode",
+   "fieldtype": "Select",
+   "label": "Operating Mode",
+   "options": "Shared Register\nMultiple Dedicated Registers"
+  },
+  {
+   "fieldname": "assigned_user",
+   "fieldtype": "Data",
+   "label": "Assigned User / Cashier"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Active"
+  },
+  {
+   "fieldname": "current_session",
+   "fieldtype": "Data",
+   "label": "Current Session ID",
+   "read_only": 1
+  }
+ ],
+ "modified": "2026-11-01 10:00:00",
+ "modified_by": "Administrator",
+ "module": "Tillpost",
+ "name": "Tillpost Cash Register",
+ "naming_rule": "By fieldname",
+ "autoname": "field:register_name",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "actions": [],
+ "autoname": "field:output_key",
+ "creation": "2026-11-16 12:00:00",
+ "description": "One edited picture made by Studios. Goes on a product only when a person approves it.",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "output_key",
+  "product",
+  "shot_ids",
+  "channel",
+  "look",
+  "engine",
+  "status",
+  "parent_output",
+  "file_path",
+  "sha256",
+  "photo",
+  "decided_at"
+ ],
+ "fields": [
+  {
+   "fieldname": "output_key",
+   "fieldtype": "Data",
+   "label": "Output ID",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "product",
+   "fieldtype": "Link",
+   "label": "Product",
+   "options": "Item",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "shot_ids",
+   "fieldtype": "Small Text",
+   "label": "Made from shots"
+  },
+  {
+   "fieldname": "channel",
+   "fieldtype": "Select",
+   "label": "Channel",
+   "options": "website\npost\nstory\nsquare",
+   "default": "website",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "look",
+   "fieldtype": "Data",
+   "label": "Look"
+  },
+  {
+   "fieldname": "engine",
+   "fieldtype": "Data",
+   "label": "Engine"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "candidate\napproved\nrejected",
+   "default": "candidate",
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "parent_output",
+   "fieldtype": "Data",
+   "label": "Made for a 'more' request on"
+  },
+  {
+   "fieldname": "file_path",
+   "fieldtype": "Data",
+   "label": "File (site-relative path)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sha256",
+   "fieldtype": "Data",
+   "label": "SHA-256",
+   "read_only": 1
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Data",
+   "label": "Photo on the product (File)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "decided_at",
+   "fieldtype": "Datetime",
+   "label": "Decided at",
+   "read_only": 1
+  }
+ ],
+ "modified": "2026-11-16 12:00:00",
+ "modified_by": "Administrator",
+ "module": "Tillpost",
+ "name": "Tillpost Studio Output",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

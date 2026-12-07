@@ -1,0 +1,140 @@
+{
+ "actions": [],
+ "autoname": "field:shot_id",
+ "creation": "2026-11-16 12:00:00",
+ "description": "One original photo from the Tillpost Studios camera. The file itself is kept outside the database, never changed.",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "shot_id",
+  "product",
+  "item_code",
+  "status",
+  "kind",
+  "look",
+  "taken_at",
+  "device",
+  "file_name",
+  "original_path",
+  "sha256",
+  "bytes",
+  "quick_photo",
+  "product_photo",
+  "collected_at"
+ ],
+ "fields": [
+  {
+   "fieldname": "shot_id",
+   "fieldtype": "Data",
+   "label": "Shot ID",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "product",
+   "fieldtype": "Link",
+   "label": "Product",
+   "options": "Item",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "label": "Taken for item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "captured\ncollected\nedited\ndone\nskipped",
+   "default": "captured",
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "kind",
+   "fieldtype": "Select",
+   "label": "Kind",
+   "options": "whole\ncloseup",
+   "default": "whole"
+  },
+  {
+   "fieldname": "look",
+   "fieldtype": "Data",
+   "label": "Look asked for"
+  },
+  {
+   "fieldname": "taken_at",
+   "fieldtype": "Datetime",
+   "label": "Taken at"
+  },
+  {
+   "fieldname": "device",
+   "fieldtype": "Data",
+   "label": "Device"
+  },
+  {
+   "fieldname": "file_name",
+   "fieldtype": "Data",
+   "label": "File name"
+  },
+  {
+   "fieldname": "original_path",
+   "fieldtype": "Data",
+   "label": "Original (site-relative path)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sha256",
+   "fieldtype": "Data",
+   "label": "SHA-256",
+   "read_only": 1
+  },
+  {
+   "fieldname": "bytes",
+   "fieldtype": "Int",
+   "label": "Size (bytes)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "quick_photo",
+   "fieldtype": "Data",
+   "label": "Quick copy (File)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "product_photo",
+   "fieldtype": "Data",
+   "label": "Photo now on the product (File)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "collected_at",
+   "fieldtype": "Datetime",
+   "label": "Collected by Studios at",
+   "read_only": 1
+  }
+ ],
+ "modified": "2026-11-16 12:00:00",
+ "modified_by": "Administrator",
+ "module": "Tillpost",
+ "name": "Tillpost Studio Shot",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,109 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "creation": "2026-12-03 12:00:00",
+ "description": "A sale the server could not match to its sticker (two phones sold one piece offline, a sticker that already left, ...). A person checks it and writes what was done.",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "problem",
+  "piece",
+  "item_code",
+  "sales_invoice",
+  "earlier_invoice",
+  "piece_status",
+  "details",
+  "status",
+  "resolution",
+  "resolved_by",
+  "resolved_on"
+ ],
+ "fields": [
+  {
+   "fieldname": "problem",
+   "fieldtype": "Select",
+   "label": "Problem",
+   "options": "Sold twice\nNot on the shelf\nOther product\nUnknown sticker",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "piece",
+   "fieldtype": "Data",
+   "label": "Sticker number",
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "label": "Product",
+   "options": "Item"
+  },
+  {
+   "fieldname": "sales_invoice",
+   "fieldtype": "Link",
+   "label": "This sale",
+   "options": "Sales Invoice",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "earlier_invoice",
+   "fieldtype": "Link",
+   "label": "Earlier sale",
+   "options": "Sales Invoice"
+  },
+  {
+   "fieldname": "piece_status",
+   "fieldtype": "Data",
+   "label": "Sticker state at that time"
+  },
+  {
+   "fieldname": "details",
+   "fieldtype": "Small Text",
+   "label": "What happened"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Open\nDone",
+   "default": "Open",
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "resolution",
+   "fieldtype": "Small Text",
+   "label": "What was done"
+  },
+  {
+   "fieldname": "resolved_by",
+   "fieldtype": "Data",
+   "label": "Done by"
+  },
+  {
+   "fieldname": "resolved_on",
+   "fieldtype": "Datetime",
+   "label": "Done on"
+  }
+ ],
+ "modified": "2026-12-03 12:00:00",
+ "modified_by": "Administrator",
+ "module": "Tillpost",
+ "name": "Tillpost Sale Check",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

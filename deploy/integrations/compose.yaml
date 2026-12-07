@@ -1,0 +1,60 @@
+# Tillpost integrations stack (separate from the ERPNext production/test stacks).
+# Start:  docker compose -f deploy/integrations/compose.yaml up -d
+# Ports bind to 127.0.0.1 only, matching the Frappe stacks; nothing is exposed to the shop LAN.
+name: tillpost-integrations
+
+services:
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: tillpost-n8n
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5678:5678"
+    environment:
+      - N8N_HOST=localhost
+      - WEBHOOK_URL=http://localhost:5678/
+      - GENERIC_TIMEZONE=Asia/Dhaka
+      # Workflows read their settings from $env (values from /etc/tillpost/env via --env-file).
+      - N8N_BLOCK_ENV_ACCESS_IN_NODE=false
+      # Receipt SMS go out through the sender phone: "SMS Gateway for Android", Local Server.
+      # (Payment SMS no longer pass through n8n: each POS counter checks them itself.)
+      - SMS_GATEWAY_URL=${SMS_GATEWAY_URL:-}
+      - SMS_GATEWAY_USER=${SMS_GATEWAY_USER:-}
+      - SMS_GATEWAY_PASSWORD=${SMS_GATEWAY_PASSWORD:-}
+      # Counters' shared secret: only they may trigger receipts.
+      - TILLPOST_PAYMENT_TOKEN=${TILLPOST_PAYMENT_TOKEN:-}
+      # Light and quiet (owner, 5 Dec 2026): no telemetry or update checks, old run logs pruned, small heap.
+      - N8N_DIAGNOSTICS_ENABLED=false
+      - N8N_VERSION_NOTIFICATIONS_ENABLED=false
+      - N8N_TEMPLATES_ENABLED=false
+      - EXECUTIONS_DATA_PRUNE=true
+      - EXECUTIONS_DATA_MAX_AGE=168
+      - NODE_OPTIONS=--max-old-space-size=256
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./n8n:/workflows:ro,z
+
+  whatsapp-api:
+    # WAHA (WhatsApp HTTP API). The free Core edition supports a single session named "default".
+    image: devlikeapro/waha:latest
+    container_name: tillpost-whatsapp
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      - WHATSAPP_START_SESSION=default
+      # GOWS: no hidden Chrome (about half the RAM, far less CPU); free in Core. Switching needs one QR scan.
+      - WHATSAPP_DEFAULT_ENGINE=GOWS
+      - WAHA_NO_API_KEY=True
+      - WAHA_DASHBOARD_USERNAME=admin
+      - WAHA_DASHBOARD_PASSWORD=admin
+      - WAHA_DASHBOARD_NO_PASSWORD=True
+      - WAHA_BASE_URL=http://localhost:3000
+      - WHATSAPP_API_KEY=
+    volumes:
+      # Keeps the WhatsApp login across restarts (otherwise the QR must be re-scanned).
+      - waha_sessions:/app/.sessions
+
+volumes:
+  n8n_data:
+  waha_sessions:

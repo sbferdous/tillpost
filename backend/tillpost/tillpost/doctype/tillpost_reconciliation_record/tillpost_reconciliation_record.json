@@ -1,0 +1,122 @@
+{
+ "actions": [],
+ "creation": "2026-11-01 10:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "account",
+  "reconciliation_type",
+  "statement_date",
+  "status",
+  "column_break_1",
+  "statement_balance",
+  "book_balance",
+  "difference",
+  "section_break_notes",
+  "notes",
+  "reconciled_by",
+  "reconciled_at"
+ ],
+ "fields": [
+  {
+   "fieldname": "account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Account",
+   "options": "Account",
+   "reqd": 1
+  },
+  {
+   "default": "Bank",
+   "fieldname": "reconciliation_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Type",
+   "options": "Bank\nbKash\nNagad\nCard Settlement",
+   "reqd": 1
+  },
+  {
+   "fieldname": "statement_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Statement Date",
+   "reqd": 1
+  },
+  {
+   "default": "Unreconciled",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Reconciled\nUnreconciled\nInvestigating",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "statement_balance",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "External Statement Balance",
+   "reqd": 1
+  },
+  {
+   "fieldname": "book_balance",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "General Ledger Book Balance",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "difference",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Discrepancy / Difference"
+  },
+  {
+   "fieldname": "section_break_notes",
+   "fieldtype": "Section Break",
+   "label": "Notes & Audit"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Reconciliation Notes / Explanation"
+  },
+  {
+   "fieldname": "reconciled_by",
+   "fieldtype": "Data",
+   "label": "Reconciled By"
+  },
+  {
+   "fieldname": "reconciled_at",
+   "fieldtype": "Datetime",
+   "label": "Reconciled At"
+  }
+ ],
+ "modified": "2026-11-01 10:00:00",
+ "modified_by": "Administrator",
+ "module": "Tillpost",
+ "name": "Tillpost Reconciliation Record",
+ "naming_rule": "Expression",
+ "autoname": "format:REC-STMT-{#####}",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+# Demo shop: ERPNext + Tillpost with sample products, on http://127.0.0.1:8082
+#   docker compose up -d        first start takes ~5-10 minutes (creates the site and the demo data)
+#   docker compose logs -f init-site
+#   docker compose down -v      removes the demo and its data
+# The POS app's debug build talks to 127.0.0.1:8082 out of the box. Demo logins: see demo/seed_demo.py.
+# Change the passwords below (or set them in .env) before using this for a real shop.
+name: tillpost-demo
+
+x-engine: &engine
+  build: .
+  image: tillpost-engine:demo
+  volumes:
+    - sites:/home/frappe/frappe-bench/sites
+    - logs:/home/frappe/frappe-bench/logs
+
+x-after-init: &after-init
+  init-site:
+    condition: service_completed_successfully
+
+services:
+  db:
+    image: mariadb:11.8.9
+    restart: unless-stopped
+    command: [--character-set-server=utf8mb4, --collation-server=utf8mb4_unicode_ci, --skip-character-set-client-handshake]
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-demo-root}
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 3s
+      retries: 30
+    volumes:
+      - db-data:/var/lib/mysql
+
+  redis-cache:
+    image: redis:8.10.2-alpine3.23
+    restart: unless-stopped
+
+  redis-queue:
+    image: redis:8.10.2-alpine3.23
+    restart: unless-stopped
+
+  init-site:
+    <<: *engine
+    restart: "no"
+    entrypoint: ["bash", "-c"]
+    environment:
+      DB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-demo-root}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-admin}
+      SITE_NAME: tillpost.localhost
+    command:
+      - |
+        set -e
+        ls -1 apps > sites/apps.txt
+        bench set-config -g db_host db
+        bench set-config -gp db_port 3306
+        bench set-config -g redis_cache redis://redis-cache:6379
+        bench set-config -g redis_queue redis://redis-queue:6379
+        bench set-config -g redis_socketio redis://redis-queue:6379
+        wait-for-it -t 120 db:3306
+        if [ ! -f sites/tillpost.localhost/demo_done ]; then
+          bench new-site --force --mariadb-user-host-login-scope='%' \
+            --admin-password="$$ADMIN_PASSWORD" --db-root-username=root --db-root-password="$$DB_ROOT_PASSWORD" \
+            --install-app erpnext --install-app tillpost --set-default tillpost.localhost
+          # These two settings make this a TEST site: the POS shows it clearly and the demo seed refuses anything else.
+          bench --site tillpost.localhost set-config tillpost_environment sandbox
+          bench --site tillpost.localhost set-config -p allow_tests True
+          # The role-login tests copy the database into this one scratch database (and nothing else).
+          DBU=$$(python3 -c "import json; print(json.load(open('sites/tillpost.localhost/site_config.json'))['db_name'])")
+          mariadb -h db -uroot -p"$$DB_ROOT_PASSWORD" -e "GRANT ALL ON test_role_disposable_sandbox.* TO '$$DBU'@'%'"
+          (cd sites && ../env/bin/python ../demo/seed_demo.py)
+          touch sites/tillpost.localhost/demo_done
+        else
+          bench --site tillpost.localhost migrate
+        fi
+    depends_on:
+      db:
+        condition: service_healthy
+
+  backend:
+    <<: *engine
+    restart: unless-stopped
+    depends_on: *after-init
+
+  # ERPNext's nginx: serves the site to any host name (the apps call http://127.0.0.1:8082).
+  frontend:
+    <<: *engine
+    restart: unless-stopped
+    command: ["nginx-entrypoint.sh"]
+    environment:
+      BACKEND: backend:8000
+      SOCKETIO: backend:9000 # no live-update service: the POS apps don't use it
+      FRAPPE_SITE_NAME_HEADER: tillpost.localhost
+      CLIENT_MAX_BODY_SIZE: 50m
+    ports:
+      - "127.0.0.1:${DEMO_PORT:-8082}:8080"
+    depends_on: [backend]
+
+  queue:
+    <<: *engine
+    restart: unless-stopped
+    command: ["bench", "worker", "--queue", "short,default,long"]
+    depends_on: *after-init
+
+  scheduler:
+    <<: *engine
+    restart: unless-stopped
+    command: ["bench", "schedule"]
+    depends_on: *after-init
+
+volumes:
+  db-data:
+  sites:
+  logs:

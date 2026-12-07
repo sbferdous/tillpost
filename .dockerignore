@@ -1,0 +1,4 @@
+*
+!backend
+!demo/seed_demo.py
+backend/**/__pycache__

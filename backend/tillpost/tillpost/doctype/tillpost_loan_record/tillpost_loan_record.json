@@ -1,0 +1,175 @@
+{
+ "actions": [],
+ "creation": "2026-11-01 10:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "loan_title",
+  "lender",
+  "loan_type",
+  "principal_amount",
+  "status",
+  "column_break_1",
+  "disbursement_date",
+  "interest_rate_pct",
+  "tenure_months",
+  "monthly_emi",
+  "section_break_balances",
+  "outstanding_balance",
+  "total_principal_paid",
+  "total_interest_paid",
+  "section_break_accounts",
+  "loan_account",
+  "interest_account",
+  "disbursement_account",
+  "next_due_date",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "loan_title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Loan Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "lender",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Lender / Financial Institution",
+   "reqd": 1
+  },
+  {
+   "default": "Bank Loan",
+   "fieldname": "loan_type",
+   "fieldtype": "Select",
+   "label": "Loan Type",
+   "options": "Bank Loan\nPersonal Loan\nMFI / NGO\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "principal_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Principal Amount (BDT)",
+   "reqd": 1
+  },
+  {
+   "default": "Active",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Active\nPaid Off",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "disbursement_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Disbursement Date"
+  },
+  {
+   "default": "0",
+   "fieldname": "interest_rate_pct",
+   "fieldtype": "Float",
+   "label": "Annual Interest Rate (%)"
+  },
+  {
+   "default": "12",
+   "fieldname": "tenure_months",
+   "fieldtype": "Int",
+   "label": "Tenure (Months)"
+  },
+  {
+   "default": "0",
+   "fieldname": "monthly_emi",
+   "fieldtype": "Currency",
+   "label": "Monthly EMI Amount (BDT)"
+  },
+  {
+   "fieldname": "section_break_balances",
+   "fieldtype": "Section Break",
+   "label": "Balance Tracking"
+  },
+  {
+   "default": "0",
+   "fieldname": "outstanding_balance",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Outstanding Principal (BDT)"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_principal_paid",
+   "fieldtype": "Currency",
+   "label": "Total Principal Repaid"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_interest_paid",
+   "fieldtype": "Currency",
+   "label": "Total Interest Paid"
+  },
+  {
+   "fieldname": "section_break_accounts",
+   "fieldtype": "Section Break",
+   "label": "Chart of Accounts Mapping"
+  },
+  {
+   "fieldname": "loan_account",
+   "fieldtype": "Link",
+   "label": "Loan Liability Account",
+   "options": "Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "interest_account",
+   "fieldtype": "Link",
+   "label": "Interest Expense Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "disbursement_account",
+   "fieldtype": "Link",
+   "label": "Disbursement Bank Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "next_due_date",
+   "fieldtype": "Date",
+   "label": "Next Installment Date"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  }
+ ],
+ "modified": "2026-11-09 10:00:00",
+ "modified_by": "Administrator",
+ "module": "Tillpost",
+ "name": "Tillpost Loan Record",
+ "naming_rule": "Expression",
+ "autoname": "format:LOAN-{#####}",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ]
+}

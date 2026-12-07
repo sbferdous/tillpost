@@ -1,0 +1,129 @@
+{
+ "actions": [],
+ "autoname": "field:piece_no",
+ "creation": "2026-11-18 18:00:00",
+ "description": "One physical piece with its own sticker: where it came from (memo, supplier) and where it went.",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "piece_no",
+  "item_code",
+  "status",
+  "tag_code",
+  "supplier",
+  "purchase_invoice",
+  "memo_line",
+  "buy_rate",
+  "sales_invoice",
+  "sold_on",
+  "history",
+  "print_job",
+  "printed_on",
+  "label_size"
+ ],
+ "fields": [
+  {
+   "fieldname": "piece_no",
+   "fieldtype": "Data",
+   "label": "Piece number (the sticker's barcode)",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "options": "Item",
+   "label": "Product",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "options": "Not printed\nIn stock\nSold\nBack to supplier\nConverted",
+   "default": "In stock",
+   "label": "Status",
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "tag_code",
+   "fieldtype": "Data",
+   "label": "Code printed on the sticker"
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Link",
+   "options": "Supplier",
+   "label": "Supplier"
+  },
+  {
+   "fieldname": "purchase_invoice",
+   "fieldtype": "Link",
+   "options": "Purchase Invoice",
+   "label": "Memo"
+  },
+  {
+   "fieldname": "memo_line",
+   "fieldtype": "Int",
+   "label": "Place on the memo (SL)"
+  },
+  {
+   "fieldname": "buy_rate",
+   "fieldtype": "Currency",
+   "label": "Bought for"
+  },
+  {
+   "fieldname": "sales_invoice",
+   "fieldtype": "Link",
+   "options": "Sales Invoice",
+   "label": "Sold in"
+  },
+  {
+   "fieldname": "sold_on",
+   "fieldtype": "Datetime",
+   "label": "Sold on"
+  },
+  {
+   "fieldname": "history",
+   "fieldtype": "Small Text",
+   "label": "History"
+  },
+  {
+   "fieldname": "print_job",
+   "fieldtype": "Data",
+   "label": "Print job",
+   "search_index": 1
+  },
+  {
+   "fieldname": "printed_on",
+   "fieldtype": "Datetime",
+   "label": "Printed on"
+  },
+  {
+   "fieldname": "label_size",
+   "fieldtype": "Data",
+   "label": "Sticker size (mm)"
+  }
+ ],
+ "modified": "2026-11-19 10:00:00",
+ "modified_by": "Administrator",
+ "module": "Tillpost",
+ "name": "Tillpost Piece",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

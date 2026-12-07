@@ -1,0 +1,69 @@
+{
+ "actions": [],
+ "creation": "2026-11-01 10:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "month",
+  "expense_category",
+  "monthly_budget",
+  "alert_threshold_pct",
+  "expense_account"
+ ],
+ "fields": [
+  {
+   "fieldname": "month",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Month (YYYY-MM)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "expense_category",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Expense Category",
+   "reqd": 1
+  },
+  {
+   "fieldname": "monthly_budget",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Monthly Budget (BDT)",
+   "reqd": 1
+  },
+  {
+   "default": "90",
+   "fieldname": "alert_threshold_pct",
+   "fieldtype": "Float",
+   "label": "Alert Threshold (%)"
+  },
+  {
+   "fieldname": "expense_account",
+   "fieldtype": "Link",
+   "label": "Expense Account",
+   "options": "Account"
+  }
+ ],
+ "modified": "2026-11-01 10:00:00",
+ "modified_by": "Administrator",
+ "module": "Tillpost",
+ "name": "Tillpost Business Budget",
+ "naming_rule": "Expression",
+ "autoname": "format:BGT-{month}-{expense_category}",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ]
+}

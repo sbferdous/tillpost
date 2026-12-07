@@ -1,0 +1,157 @@
+{
+ "actions": [],
+ "creation": "2026-11-01 10:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "register",
+  "operator",
+  "status",
+  "opened_at",
+  "closed_at",
+  "column_break_1",
+  "opening_balance",
+  "expected_closing",
+  "counted_closing",
+  "difference",
+  "section_break_discrepancy",
+  "discrepancy_reason",
+  "discrepancy_approved_by",
+  "discrepancy_approval_status",
+  "section_break_details",
+  "opening_notes",
+  "closing_notes",
+  "denominations_json"
+ ],
+ "fields": [
+  {
+   "fieldname": "register",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Cash Register",
+   "options": "Tillpost Cash Register",
+   "reqd": 1
+  },
+  {
+   "fieldname": "operator",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Operator",
+   "reqd": 1
+  },
+  {
+   "default": "Open",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Open\nClosed",
+   "reqd": 1
+  },
+  {
+   "fieldname": "opened_at",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Opened At",
+   "reqd": 1
+  },
+  {
+   "fieldname": "closed_at",
+   "fieldtype": "Datetime",
+   "label": "Closed At"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "opening_balance",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Opening Cash"
+  },
+  {
+   "default": "0",
+   "fieldname": "expected_closing",
+   "fieldtype": "Currency",
+   "label": "Expected Closing Cash"
+  },
+  {
+   "default": "0",
+   "fieldname": "counted_closing",
+   "fieldtype": "Currency",
+   "label": "Counted Closing Cash"
+  },
+  {
+   "default": "0",
+   "fieldname": "difference",
+   "fieldtype": "Currency",
+   "label": "Difference (Over / Short)"
+  },
+  {
+   "fieldname": "section_break_discrepancy",
+   "fieldtype": "Section Break",
+   "label": "Discrepancy Audit"
+  },
+  {
+   "fieldname": "discrepancy_reason",
+   "fieldtype": "Small Text",
+   "label": "Discrepancy Explanation"
+  },
+  {
+   "fieldname": "discrepancy_approved_by",
+   "fieldtype": "Data",
+   "label": "Approved By"
+  },
+  {
+   "default": "None",
+   "fieldname": "discrepancy_approval_status",
+   "fieldtype": "Select",
+   "label": "Approval Status",
+   "options": "None\nPending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "section_break_details",
+   "fieldtype": "Section Break",
+   "label": "Notes & Denominations"
+  },
+  {
+   "fieldname": "opening_notes",
+   "fieldtype": "Small Text",
+   "label": "Opening Notes"
+  },
+  {
+   "fieldname": "closing_notes",
+   "fieldtype": "Small Text",
+   "label": "Closing Notes"
+  },
+  {
+   "fieldname": "denominations_json",
+   "fieldtype": "Text",
+   "label": "Denomination Breakdown JSON"
+  }
+ ],
+ "modified": "2026-11-01 10:00:00",
+ "modified_by": "Administrator",
+ "module": "Tillpost",
+ "name": "Tillpost Cash Session",
+ "naming_rule": "Expression",
+ "autoname": "format:CSES-{YYYY}{MM}{DD}-{#####}",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "actions": [],
+ "autoname": "field:slug",
+ "creation": "2026-11-16 18:00:00",
+ "description": "A collection on the website (Jamdani, Demo Town…). Edited in the POS, pushed to the website.",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "slug",
+  "kind",
+  "sort",
+  "visible",
+  "name_en",
+  "name_bn",
+  "line_en",
+  "line_bn",
+  "specs_en",
+  "specs_bn",
+  "image",
+  "alt_en",
+  "alt_bn"
+ ],
+ "fields": [
+  {
+   "fieldname": "slug",
+   "fieldtype": "Data",
+   "label": "Slug (web address)",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "kind",
+   "fieldtype": "Select",
+   "label": "Kind",
+   "options": "saree\nclothing",
+   "default": "clothing"
+  },
+  {
+   "fieldname": "sort",
+   "fieldtype": "Int",
+   "label": "Order",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "visible",
+   "fieldtype": "Check",
+   "label": "Show on website",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "name_en",
+   "fieldtype": "Data",
+   "label": "Name",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "name_bn",
+   "fieldtype": "Data",
+   "label": "Name (Bangla)"
+  },
+  {
+   "fieldname": "line_en",
+   "fieldtype": "Small Text",
+   "label": "Line"
+  },
+  {
+   "fieldname": "line_bn",
+   "fieldtype": "Small Text",
+   "label": "Line (Bangla)"
+  },
+  {
+   "fieldname": "specs_en",
+   "fieldtype": "Small Text",
+   "label": "Details"
+  },
+  {
+   "fieldname": "specs_bn",
+   "fieldtype": "Small Text",
+   "label": "Details (Bangla)"
+  },
+  {
+   "fieldname": "image",
+   "fieldtype": "Data",
+   "label": "Picture (website reference)"
+  },
+  {
+   "fieldname": "alt_en",
+   "fieldtype": "Small Text",
+   "label": "Picture description"
+  },
+  {
+   "fieldname": "alt_bn",
+   "fieldtype": "Small Text",
+   "label": "Picture description (Bangla)"
+  }
+ ],
+ "modified": "2026-11-18 16:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tillpost",
+ "name": "Tillpost Web Collection",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "sort",
+ "sort_order": "ASC",
+ "states": []
+}

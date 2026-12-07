@@ -1,0 +1,64 @@
+{
+ "actions": [],
+ "creation": "2026-11-01 10:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "staff_max_self_approval",
+  "manager_max_approval",
+  "mandatory_approval_categories",
+  "require_receipt_threshold",
+  "operating_mode"
+ ],
+ "fields": [
+  {
+   "default": "500",
+   "fieldname": "staff_max_self_approval",
+   "fieldtype": "Currency",
+   "label": "Max Staff Self-Approval Amount (BDT)"
+  },
+  {
+   "default": "5000",
+   "fieldname": "manager_max_approval",
+   "fieldtype": "Currency",
+   "label": "Max Manager Approval Limit (BDT)"
+  },
+  {
+   "default": "Shop Rent, Salary, Repairs & Maintenance",
+   "fieldname": "mandatory_approval_categories",
+   "fieldtype": "Small Text",
+   "label": "Categories Always Requiring Approval"
+  },
+  {
+   "default": "1000",
+   "fieldname": "require_receipt_threshold",
+   "fieldtype": "Currency",
+   "label": "Receipt Photo Required Above (BDT)"
+  },
+  {
+   "default": "Shared Register",
+   "fieldname": "operating_mode",
+   "fieldtype": "Select",
+   "label": "Cash Register Operating Mode",
+   "options": "Shared Register\nMultiple Dedicated Registers"
+  }
+ ],
+ "issingle": 1,
+ "modified": "2026-11-01 10:00:00",
+ "modified_by": "Administrator",
+ "module": "Tillpost",
+ "name": "Tillpost Expense Policy",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ]
+}

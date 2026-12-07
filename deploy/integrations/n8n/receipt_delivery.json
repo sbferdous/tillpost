@@ -1,0 +1,214 @@
+{
+  "name": "Tillpost Receipt Delivery (WhatsApp -> SMS)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "tillpost-receipt",
+        "responseMode": "lastNode",
+        "options": {},
+        "responseData": "noData"
+      },
+      "id": "ecaea6d6-b50b-5b85-8ac4-86ef009f0900",
+      "name": "POS sale",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "effcfcaf-915f-54ab-9667-4bcedb9d9dd4"
+    },
+    {
+      "parameters": {
+        "jsCode": "// POS sale -> full WhatsApp receipt + short SMS fallback. Runs once for all items.\nconst out = [];\n// Only counters send receipts: they carry the shared secret (this workflow can text any number).\nconst want = String($env.TILLPOST_PAYMENT_TOKEN || '');\nfor (const { json } of $input.all()) {\nif (want && (json.headers || {})['x-tillpost-token'] !== want) continue;\nconst s = json.body || json; // Webhook items wrap the POST as { headers, body, ... }\nconst phone = String(s.customer_phone || '').replace(/\\D/g, '');\nif (!/^8801\\d{9}$/.test(phone)) continue; // guest checkout or bad number: nothing to send\n\nconst tk = (v) => `Tk ${Number(v || 0).toLocaleString('en-IN', { maximumFractionDigits: 2 })}`;\nconst shop = s.shop || {};\nconst items = s.items || [];\nconst amount = (i) => (i.amount != null ? i.amount : (i.rate || 0) * (i.qty || 0));\nconst pieces = (i) => (Array.isArray(i.pieces) ? i.pieces.filter(Boolean) : []);\n\n// WhatsApp: the whole receipt, like the counter's, plus each item's sticker number (returns are matched by it).\nconst whatsapp = [\n  `*${shop.name || 'Tillpost'}*`,\n  shop.address || null,\n  shop.phone ? `Helpline: ${shop.phone}` : null,\n  shop.website || null,\n  '',\n  `*Invoice:* ${s.invoice_id}`,\n  s.date ? `Date: ${s.date}${s.time ? `, ${s.time}` : ''}` : null,\n  s.cashier_name ? `Cashier: ${s.cashier_name}` : null,\n  s.customer_name ? `Customer: ${s.customer_name}` : null,\n  '',\n  '*Items*',\n  ...items.flatMap((i, n) => [\n    `${n + 1}. ${i.item_name || i.item_code}`,\n    `   ${i.qty} × ${tk(i.rate)} = ${tk(amount(i))}`,\n    pieces(i).length ? `   Sticker: ${pieces(i).join(', ')}` : null,\n  ]),\n  '',\n  Number(s.subtotal) > 0 ? `Subtotal: ${tk(s.subtotal)}` : null,\n  Number(s.discount) > 0 ? `Discount: -${tk(s.discount)}` : null,\n  Number(s.vat) > 0 ? `VAT: ${tk(s.vat)}` : null,\n  `*Total: ${tk(s.grand_total)}*`,\n  Number(s.paid) > 0 ? `Paid (${s.payment_method || 'Cash'}): ${tk(s.paid)}` : `Payment: ${s.payment_method || 'Cash'}`,\n  Number(s.change) > 0 ? `Change: ${tk(s.change)}` : null,\n  shop.return_policy ? `\\n${shop.return_policy}` : null,\n  `\\nThank you, ${s.customer_name || 'valued customer'}! 🌸`,\n].filter((l) => l !== null && l !== undefined).join('\\n');\n\n// SMS: plain English letters only (one Bangla letter makes every SMS hold 70 characters instead of 160), at most\n// two SMS long. Each item: short name + last 4 digits of its sticker, so a return is matched even without the invoice.\nconst ascii = (t) => String(t || '').replace(/[^\\x20-\\x7E]/g, '').replace(/\\s+/g, ' ').trim();\nconst short = (i) => ascii((i.item_name || i.item_code || '').split(' - ')[0]).slice(0, 22).trim();\nconst tag = (i) => pieces(i).map((p) => `#${String(p).slice(-4)}`).join(',');\nconst head = `${ascii(shop.name).split(/[-\\s]/)[0] || 'Tillpost'} Inv ${s.invoice_id}${s.date ? ` ${ascii(s.date)}` : ''} ${tk(s.grand_total).replace(' ', '')}.`;\nconst tail = `. Keep this SMS for exchange.${shop.phone ? ` ${ascii(shop.phone)}` : ''}`;\nlet body = '';\nitems.forEach((i, n) => {\n  const part = ` ${n + 1})${short(i)}${i.qty > 1 ? ` x${i.qty}` : ''}${tag(i) ? ` ${tag(i)}` : ''}`;\n  const more = ` +${items.length - n} more`;\n  if (body.includes('more')) return;\n  body += (head + body + part + tail).length <= 306 ? part : more;\n});\nconst sms = head + body + tail;\n\n// shortcut: SMS gateway credentials ride in the item (visible in n8n execution logs on this PC); move to an n8n credential if shared.\nconst auth = 'Basic ' + Buffer.from(`${$env.SMS_GATEWAY_USER || ''}:${$env.SMS_GATEWAY_PASSWORD || ''}`).toString('base64');\n\nout.push({\n  json: {\n    phone,\n    chat_id: `${phone}@c.us`,\n    whatsapp_text: whatsapp,\n    sms_text: sms,\n    sms_to: `+${phone}`,\n    sms_url: `${String($env.SMS_GATEWAY_URL || '').replace(/\\/+$/, '')}/messages`, // current API (README's /message is older)\n    sms_auth: auth,\n  },\n});\n}\nreturn out;\n"
+      },
+      "id": "54c79b5b-3578-5f62-97d3-3eca34eaeb5a",
+      "name": "Format receipt",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "=http://whatsapp-api:3000/api/contacts/check-exists?session=default&phone={{ $json.phone }}",
+        "options": {
+          "timeout": 8000
+        }
+      },
+      "id": "fc44a6b8-d9b2-5568-a3e2-44b9280d755e",
+      "name": "WhatsApp check",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        0
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "b9eaeb92-7d2c-58dd-a655-814bb3118441",
+              "leftValue": "={{ $json.numberExists === true }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "1d1c517a-37e4-518b-881d-d54fe7c0f15f",
+      "name": "On WhatsApp?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        660,
+        -80
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://whatsapp-api:3000/api/sendText",
+        "options": {
+          "timeout": 8000
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ session: 'default', chatId: $('Format receipt').item.json.chat_id, text: $('Format receipt').item.json.whatsapp_text }) }}"
+      },
+      "id": "ae88c6a7-ee22-52f5-b9a0-ce73111c251e",
+      "name": "Send WhatsApp",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        880,
+        -160
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Format receipt').item.json.sms_url }}",
+        "options": {
+          "timeout": 8000
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "={{ $('Format receipt').item.json.sms_auth }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ textMessage: { text: $('Format receipt').item.json.sms_text }, phoneNumbers: [$('Format receipt').item.json.sms_to] }) }}"
+      },
+      "id": "650e7f4f-f347-5d59-9041-9bc362713160",
+      "name": "Send SMS (phone gateway)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1100,
+        80
+      ]
+    }
+  ],
+  "connections": {
+    "POS sale": {
+      "main": [
+        [
+          {
+            "node": "Format receipt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format receipt": {
+      "main": [
+        [
+          {
+            "node": "WhatsApp check",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WhatsApp check": {
+      "main": [
+        [
+          {
+            "node": "On WhatsApp?",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Send SMS (phone gateway)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "On WhatsApp?": {
+      "main": [
+        [
+          {
+            "node": "Send WhatsApp",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Send SMS (phone gateway)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send WhatsApp": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Send SMS (phone gateway)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false,
+  "id": "fwReceiptDelivery1"
+}

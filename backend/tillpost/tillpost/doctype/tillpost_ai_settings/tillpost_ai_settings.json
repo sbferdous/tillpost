@@ -1,0 +1,117 @@
+{
+ "actions": [],
+ "creation": "2026-10-31 20:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "provider",
+  "api_endpoint",
+  "api_key",
+  "column_break_1",
+  "model",
+  "max_tokens",
+  "temperature",
+  "section_break_limits",
+  "monthly_budget",
+  "requests_this_month",
+  "anonymize_data",
+  "disclaimer_accepted"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enable AI Assistant"
+  },
+  {
+   "default": "disabled",
+   "fieldname": "provider",
+   "fieldtype": "Select",
+   "label": "AI Provider",
+   "options": "disabled\nopenai_compatible\nlocal"
+  },
+  {
+   "default": "http://127.0.0.1:3001/v1",
+   "fieldname": "api_endpoint",
+   "fieldtype": "Data",
+   "label": "API Endpoint URL"
+  },
+  {
+   "fieldname": "api_key",
+   "fieldtype": "Password",
+   "label": "API Key"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "gpt-4o-mini",
+   "fieldname": "model",
+   "fieldtype": "Data",
+   "label": "Model Name"
+  },
+  {
+   "default": "1000",
+   "fieldname": "max_tokens",
+   "fieldtype": "Int",
+   "label": "Max Tokens Per Request"
+  },
+  {
+   "default": "0.2",
+   "fieldname": "temperature",
+   "fieldtype": "Float",
+   "label": "Temperature"
+  },
+  {
+   "fieldname": "section_break_limits",
+   "fieldtype": "Section Break",
+   "label": "Budget & Privacy Controls"
+  },
+  {
+   "default": "1000",
+   "fieldname": "monthly_budget",
+   "fieldtype": "Int",
+   "label": "Monthly Query Limit"
+  },
+  {
+   "default": "0",
+   "fieldname": "requests_this_month",
+   "fieldtype": "Int",
+   "label": "Queries Used This Month",
+   "read_only": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "anonymize_data",
+   "fieldtype": "Check",
+   "label": "Anonymize Data Sent to AI"
+  },
+  {
+   "default": "0",
+   "fieldname": "disclaimer_accepted",
+   "fieldtype": "Check",
+   "label": "Disclaimer Accepted"
+  }
+ ],
+ "issingle": 1,
+ "modified": "2026-10-31 20:00:00",
+ "modified_by": "Administrator",
+ "module": "Tillpost",
+ "name": "Tillpost AI Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ]
+}

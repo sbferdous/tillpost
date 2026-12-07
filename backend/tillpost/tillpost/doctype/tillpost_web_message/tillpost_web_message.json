@@ -1,0 +1,100 @@
+{
+ "actions": [],
+ "autoname": "field:msg_id",
+ "creation": "2026-11-16 20:00:00",
+ "description": "A message a customer sent through the website's contact form.",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "msg_id",
+  "received_at",
+  "sender_name",
+  "phone",
+  "email",
+  "message",
+  "product",
+  "lang",
+  "status",
+  "status_sent"
+ ],
+ "fields": [
+  {
+   "fieldname": "msg_id",
+   "fieldtype": "Data",
+   "label": "Website message ID",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "received_at",
+   "fieldtype": "Datetime",
+   "label": "Sent at",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "sender_name",
+   "fieldtype": "Data",
+   "label": "Name",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "message",
+   "fieldtype": "Small Text",
+   "label": "Message"
+  },
+  {
+   "fieldname": "product",
+   "fieldtype": "Data",
+   "label": "About product"
+  },
+  {
+   "fieldname": "lang",
+   "fieldtype": "Data",
+   "label": "Language"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "new\nanswered\ndeleted",
+   "default": "new",
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "status_sent",
+   "fieldtype": "Check",
+   "label": "Status sent to website",
+   "default": "1"
+  }
+ ],
+ "modified": "2026-11-16 20:00:00",
+ "modified_by": "Administrator",
+ "module": "Tillpost",
+ "name": "Tillpost Web Message",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
